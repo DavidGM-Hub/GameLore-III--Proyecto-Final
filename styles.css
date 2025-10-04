@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+html {
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+
+body {
+    margin: 0;
+    background: #f4f4f4;
+}
+
+
+.navbar {
+    background: #222;
+    color: #fff;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 1200;
+}
+
+#toggleSidebar {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+    margin-right: 20px;
+
+    position: relative;
+    z-index: 1200;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    background: #333;
+    color: #fff;
+    padding-top: 60px;
+    transform: translateX(-220px);
+    transition: transform 0.3s ease;
+    z-index: 1100;
+}
+
+.sidebar.abierta {
+    transform: translateX(0);
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 15px 20px;
+}
+
+.sidebar a {
+    color: #fff;
+    text-decoration: none;
+}
+
+@media (min-width: 600px) {
+    .sidebar.abierta~.contenido {
+        margin-left: 200px;
+    }
+}
+
+.contenido {
+    flex: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+
+    width: 100%;
+    cursor: pointer;
+    transition: margin-left 0.3s ease;
+}
+
+/* Carrusel de inicio */
+
+.seccion-carrusel {
+    width: 100vw;
+    background: #8f54a7;
+    overflow: auto;
+    margin: 0;
+    padding: 30px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.carrusel {
+    display: flex;
+    gap: 40px;
+   
+    padding: 0 120px;
+    
+    min-width: 130vw;
+   
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.carrusel img {
+    width: 260px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 30px;
+    box-shadow: 0 10px 16px rgba(0, 0, 0, 0.18);
+    flex-shrink: 0;
+    transition: transform 0.2s;
+}
+
+.carrusel {
+    scrollbar-width: none; 
+}
+.carrusel::-webkit-scrollbar {
+    display: none; 
+}
+
+.carrusel img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.20);
+}
+
+
+
+
+/*Secciones de los Botones*/
+
+.seccion {
+    text-align: center;
+    background: #fff;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 100px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
