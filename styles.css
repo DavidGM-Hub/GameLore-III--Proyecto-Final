@@ -78,24 +78,12 @@ body {
     }
 }
 
-.contenido {
-    flex: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-
-    width: 100%;
-    cursor: pointer;
-    transition: margin-left 0.3s ease;
-}
 
 /* Carrusel de inicio */
 
 .seccion-carrusel {
     width: 100vw;
-    background: #8f54a7;
+    background: #ffaa2a;
     overflow: auto;
     margin: 0;
     padding: 30px 0;
@@ -106,13 +94,13 @@ body {
 .carrusel {
     display: flex;
     gap: 40px;
-   
-    padding: 0 120px;
-    
-    min-width: 130vw;
-   
-    overflow-x: auto;
+
+    width: 100%;
+    padding: 0 30px 30px;
+
+    overflow-x: hidden;
     scroll-behavior: smooth;
+    width: 90vw;
 }
 
 .carrusel img {
@@ -125,11 +113,62 @@ body {
     transition: transform 0.2s;
 }
 
-.carrusel {
-    scrollbar-width: none; 
+
+.carrusel-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background-color: #8f54a7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
+
+.carrusel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    border: none;
+
+    border-radius: 50%;
+    font-size: 2rem;
+    width: 48px;
+    height: 48px;
+
+    cursor: pointer;
+    z-index: 2;
+    opacity: 0.7;
+}
+
+
+.carrusel-btn {
+    display: none;
+}
+
+
+.carrusel-btn.left {
+    left: 10px;
+}
+
+.carrusel-btn.right {
+    right: 10px;
+}
+
+.carrusel {
+    display: flex;
+    gap: 40px;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    width: 90vw;
+}
+
+.carrusel {
+    scrollbar-width: none;
+}
+
 .carrusel::-webkit-scrollbar {
-    display: none; 
+    display: none;
 }
 
 .carrusel img:hover {
@@ -137,7 +176,28 @@ body {
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.20);
 }
 
+/*Fin Carrusel de inicio*/
 
+/*Contenido*/
+
+.contenido {
+    background-color: #000000;
+
+
+    flex: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+
+    width: 100%;
+    cursor: pointer;
+    transition: margin-left 0.3s ease;
+}
+
+/*Fin Contenido*/
 
 
 /*Secciones de los Botones*/
@@ -145,10 +205,13 @@ body {
 .seccion {
     text-align: center;
     background: #fff;
-    margin-bottom: 20px;
+
+    margin: 0;
     padding: 20px;
     border-radius: 100px;
-    width: 100%;
-    max-width: 600px;
+    width: 280px;
+
+    max-width: 320px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
 }

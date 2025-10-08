@@ -11,3 +11,19 @@ toggleBtn.addEventListener('click', () => {
         contenido.style.marginLeft = '0';
     }
 });
+
+
+
+/** Animacion del Carrusel*/
+
+// script.js
+setInterval(() => {
+    const carrusel = document.querySelector('.carrusel');
+    const scrollMax = carrusel.scrollWidth - carrusel.clientWidth;
+    // Si está al final, vuelve al inicio
+    if (Math.ceil(carrusel.scrollLeft) >= scrollMax) {
+        carrusel.scrollTo({ left: 0, behavior: 'smooth' });
+    } else {
+        carrusel.scrollBy({ left: 750, behavior: 'smooth' });
+    }
+}, 2500);
