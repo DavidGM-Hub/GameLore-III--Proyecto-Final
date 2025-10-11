@@ -27,3 +27,15 @@ setInterval(() => {
         carrusel.scrollBy({ left: 750, behavior: 'smooth' });
     }
 }, 2500);
+
+
+/** Animacion del Banner*/
+
+ const slides = document.querySelectorAll('.banner-slide');
+let index = 0;
+
+setInterval(() => {
+  slides[index].classList.remove('active');
+  index = (index + 1) % slides.length;
+  slides[index].classList.add('active');
+}, 6000);
