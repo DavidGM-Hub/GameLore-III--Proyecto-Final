@@ -1,3 +1,5 @@
+/* ALT + SHIFT + F = Organiza el codigo*/
+
 * {
     margin: 0;
     padding: 0;
@@ -19,9 +21,9 @@ body {
 
 
 .navbar {
-    background: #222;
-    color: #fff;
-    padding: 15px;
+    background: #000000;
+    color: #ffffff;
+    padding: 24px;
     display: flex;
     align-items: center;
     position: relative;
@@ -46,7 +48,7 @@ body {
     top: 0;
     width: 200px;
     height: 100%;
-    background: #333;
+    background: #000000;
     color: #fff;
     padding-top: 60px;
     transform: translateX(-220px);
@@ -82,15 +84,16 @@ body {
 .banner {
     position: relative;
     width: 100%;
-    height: 800px;              /* Aumenta este valor para un banner más grande */
+    height: 800px;
+
     overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
-  }
+}
 
-  .banner-slide {
-   position: absolute;
+.banner-slide {
+    position: absolute;
     left: 0;
     top: 0;
     width: 100%;
@@ -99,23 +102,23 @@ body {
     transition: opacity .6s ease;
     opacity: 0;
     z-index: 1;
-  }
+}
 
-  .banner-slide.active {
+.banner-slide.active {
     opacity: 1;
-  }
+}
 
-  /* ==== OVERLAY GRADIENTE ==== */
-  .banner::after {
+/* ==== OVERLAY GRADIENTE ==== */
+.banner::after {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(0,0,0,0.7) 25%, rgba(0,0,0,0.2) 100%);
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.7) 25%, rgba(0, 0, 0, 0.2) 100%);
     z-index: 1;
-  }
+}
 
-  /* ==== TEXTO ==== */
-  .banner-text {
+/* ==== TEXTO ==== */
+.banner-text {
 
     position: absolute;
     top: 50%;
@@ -125,79 +128,55 @@ body {
     max-width: 500px;
     animation: fadeInUp 1.5s ease;
 
-  }
+}
 
-  .banner-text h1 {
+.banner-text h1 {
     color: #fff;
     font-size: 3.2rem;
     font-weight: 700;
     letter-spacing: 1px;
-  }
+}
 
-  .banner-text p {
+.banner-text p {
     font-size: 1.2rem;
     color: #d1d1d1;
     margin-top: 12px;
-  }
+}
 
-  /* ==== ANIMACIONES ==== */
-  @keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(-50%); }
-  }
+/* ==== ANIMACIONES ==== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
 
-  /* ==== RESPONSIVE ==== */
-  @media (max-width: 768px) {
+    to {
+        opacity: 1;
+        transform: translateY(-50%);
+    }
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
     .banner {
-      height: 350px;
+        height: 350px;
     }
 
     .banner-text h1 {
-      font-size: 2rem;
+        font-size: 2rem;
     }
 
     .banner-text p {
-      font-size: 1rem;
+        font-size: 1rem;
     }
 }
 
 /*fin Banner*/
 
-/*contenido del menu*/
-/*
-.menu__content {
-    background-color: #000000;
 
 
-    flex: auto;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    padding: 20px;
-
-    width: 100%;
-    cursor: pointer;
-    transition: margin-left 0.3s ease;
-}
 
 
-.seccion__menu {
-    text-align: center;
-    background: #fdf1f1;
-
-    margin: 0;
-    padding: 20px;
-    border-radius: 100px;
-    width: 280px;
-
-    max-width: 320px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-
-}
-
-/*Fin Contenido del menu*/
 
 /* Carrusel de inicio */
 
@@ -301,56 +280,52 @@ body {
 
 
 
-/*Libreria*/
-
-
-
-.menu__content {
-    background-color: #000000;
-
-
-    flex: auto;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    padding: 20px;
-
-    width: 100%;
-    transition: margin-left 0.3s ease;
-}
-
-
-.seccion__menu {
-    text-align: center;
-    background: #ffffff;
-    color: #000000;
-
-    margin: 0;
-    padding: 20px;
-    border-radius: 100px;
-    width: 280px;
-
-    max-width: 320px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-
-}
-
-
-
-
-
 /*  Contenido principal*/
+
+/*Titulo*/
+
+.titulo__tendencia {
+  width: 100vw;
+    background: #000000;
+    overflow: auto;
+    margin: 0;
+    padding: 30px 0;
+    display: flex
+;
+    justify-content: center;
+}
+
+
+.tendencia {
+  background: linear-gradient(90deg, #f7a037, #cf811c); /* degradado naranja oscuro */
+  padding: 10px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+
+.titulo_tendencia {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin: 0;
+  text-align: center;
+}
+
+/*Fin del Titulo */
+
+
 
 /* Grid de cartas mejorado */
 .juegos-grid {
-    
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 22px;
+    gap: 30px;
+    
     width: 100%;
-    padding: 18px;
+    padding: 50px;
+    background-color: #ffffff;
+
 }
 
 /* Card */
@@ -360,8 +335,9 @@ body {
     overflow: hidden;
     background: #1b1b1b;
     cursor: pointer;
+
     transition: transform .28s ease, box-shadow .28s ease;
-    box-shadow: 0 8px 24px rgba(10,10,10,0.15);
+    box-shadow: 0 8px 24px rgba(10, 10, 10, 0.15);
     height: 360px;
     display: flex;
     flex-direction: column;
@@ -374,6 +350,7 @@ body {
     height: 100%;
     overflow: hidden;
 }
+
 .card-media img {
     width: 100%;
     height: 100%;
@@ -389,7 +366,7 @@ body {
     right: 0;
     bottom: 0;
     padding: 12px 14px 18px;
-    background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.45) 40%, rgba(27,27,27,0.95) 100%);
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.45) 40%, rgba(27, 27, 27, 0.95) 100%);
     color: #fff;
     transform: translateY(0);
     transition: transform .28s ease;
@@ -402,8 +379,18 @@ body {
     align-items: center;
     margin-bottom: 6px;
 }
-.platform { font-size: 0.95rem; opacity: .95; color: #cfcfcf; }
-.heart { font-size: 1.05rem; color: #ffd1e6; opacity: .95; }
+
+.platform {
+    font-size: 0.95rem;
+    opacity: .95;
+    color: #cfcfcf;
+}
+
+.heart {
+    font-size: 1.05rem;
+    color: #ffd1e6;
+    opacity: .95;
+}
 
 /* Titulo y meta */
 .card-title {
@@ -412,6 +399,7 @@ body {
     font-weight: 700;
     letter-spacing: -0.2px;
 }
+
 .card-meta {
     display: flex;
     justify-content: space-between;
@@ -420,41 +408,163 @@ body {
     font-size: 0.9rem;
     color: #ddd;
 }
-.card-meta .price strong { color: #fff; }
-.card-meta .rating { color: #ffd166; }
+
+.card-meta .price strong {
+    color: #fff;
+}
+
+.card-meta .rating {
+    color: #ffd166;
+}
 
 /* Genre pill */
 .genre-pill {
     display: inline-block;
     margin-top: 10px;
-    background: rgba(255,255,255,0.06);
+    background: rgba(255, 255, 255, 0.06);
     color: #e6d6ff;
     padding: 6px 10px;
     border-radius: 999px;
     font-size: 0.8rem;
     font-weight: 600;
-    box-shadow: 0 6px 18px rgba(107,39,127,0.08);
+    box-shadow: 0 6px 18px rgba(107, 39, 127, 0.08);
 }
 
 /* Hover: levanta la card y hace zoom imagen, pill sube */
 .game-card:hover {
     transform: translateY(-14px);
-    box-shadow: 0 26px 60px rgba(16,16,16,0.32);
+    box-shadow: 0 26px 60px rgba(16, 16, 16, 0.32);
 }
+
 .game-card:hover .card-media img {
     transform: scale(1.08);
 }
+
 .game-card:hover .card-overlay {
     transform: translateY(-10px);
 }
 
 /* Ajustes responsive */
 @media (max-width: 900px) {
-    .game-card { height: 320px; }
+    .game-card {
+        height: 320px;
+    }
 }
+
 @media (max-width: 520px) {
-    .juegos-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
-    .game-card { height: 280px; border-radius: 10px; }
-    .card-overlay { padding: 10px; }
-    .card-media img { transition: transform .4s ease; }
+    .juegos-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 12px;
+    }
+
+    .game-card {
+        height: 280px;
+        border-radius: 10px;
+    }
+
+    .card-overlay {
+        padding: 10px;
+    }
+
+    .card-media img {
+        transition: transform .4s ease;
+    }
 }
+
+
+/*Boten de Ver mas  */
+
+.more_controls {
+
+    text-align: center;
+    margin: 50px;
+
+}
+
+#toggleMoreGames {
+    background: #e99211;
+    color: #fff;
+    border: 2px solid #da8231;
+    padding: 12px 40px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-size: 0.95rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ocultar cards a partir de la 9 (mostrar 8 por defecto) */
+.juegos-grid .game-card:nth-child(n+8) {
+    display: none;
+}
+
+/* cuando la grid tiene .expanded mostrar todas (mantener display flex) */
+.juegos-grid.expanded .game-card {
+    display: flex;
+}   
+
+
+
+
+
+
+/*SECCION DE GENEROS*/
+
+.generos {
+  background-color: #ecb53d;
+  color: white;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.generos h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+.contenedor-generos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.genero-card {
+  background-color: #ff9100;
+  border-radius: 10px;
+  width: 150px;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.genero-card i {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.genero-card h3 {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+.genero-card p {
+  font-size: 0.9rem;
+  color: #d4d4d4;
+}
+
+.genero-card:hover {
+  transform: translateY(-5px);
+  background-color: #000000;
+}
+
+
+/*FINAL SECCION DE GENEROS*/

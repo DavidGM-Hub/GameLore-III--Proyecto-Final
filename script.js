@@ -39,3 +39,26 @@ setInterval(() => {
   index = (index + 1) % slides.length;
   slides[index].classList.add('active');
 }, 6000);
+
+/** Mostrar mas juegos*/
+
+document.addEventListener('DOMContentLoaded', () => {
+  const grid = document.querySelector('.juegos-grid');
+  const btn = document.getElementById('toggleMoreGames');
+  if (!grid || !btn) return;
+
+  btn.addEventListener('click', () => {
+    const expanded = grid.classList.toggle('expanded');
+    btn.textContent = expanded ? 'Mostrar menos' : 'Mostrar más';
+    if (expanded) {
+      // opcional: hacer scroll para ver las nuevas cards
+      grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+
+
+
+
+ 

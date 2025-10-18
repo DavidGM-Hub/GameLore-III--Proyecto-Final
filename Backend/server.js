@@ -1,23 +1,22 @@
-
-// backend/server.js
+// ...existing code...
 const express = require('express');
 const mongoose = require('mongoose');
 const cors = require('cors');
-const gamesRoutes = require('./routes/games');
+require('dotenv').config();
+
+const gamesRouter = require('./routes/games');
+const reviewsRouter = require('./routes/reviews');
 
 const app = express();
 app.use(cors());
 app.use(express.json());
-app.use('/api/games', gamesRoutes);
 
-mongoose.connect('TU_URI_DE_ATLAS')
-  .then(() => app.listen(4000, () => console.log('Servidor backend en puerto 4000')))
-  .catch(err => console.log(err));
+mongoose.connect(process.env.MONGO_URI, { useNewUrlParser: true, useUnifiedTopology: true })
+  .then(()=> console.log('MongoDB conectado'))
+  .catch(err => console.error('MongoDB error:', err));
 
+app.use('/api/games', gamesRouter);
+app.use('/api/reviews', reviewsRouter);
 
-
-
-
-
-const cors = require('cors');
-app.use(cors());
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, ()=> console.log('Server en puerto', PORT));
