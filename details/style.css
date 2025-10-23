@@ -1,0 +1,991 @@
+/* ============================================== */
+/* 0. VARIABLES Y RESET GENERAL */
+/* ============================================== */
+/* ============================================== */
+/* I. VARIABLES CSS (IMPORTANTE) */
+/* ============================================== */
+:root {
+    /* Dimensiones */
+    --navbar-height: 60px;
+    --sidebar-width: 240px;
+
+    /* Colores */
+    --color-bg-dark: #121212;
+    /* Fondo principal (negro oscuro) */
+    --color-bg-mid: #1e1e1e;
+    /* Fondo de navbar/sidebar/secciones */
+    --color-primario: #ff8c00;
+    /* Naranja (botones, hamburguesa) */
+    --color-blanco: #ffffff;
+    /* Texto principal */
+    --color-text-muted: #aaaaaa;
+    /* Texto de enlaces/categorías */
+    --color-hover: #ffad33;
+    /* Naranja más claro para hover */
+
+    /* Colores Adicionales para Reviews */
+    --color-positive: #ff8c00;
+    /* Naranja para recomendado */
+    --color-mixed: #ffd700;
+    /* Amarillo para mixto (Opcional) */
+    --color-negative: #8a8a8a;
+    /* Gris para no recomendado */
+    --color-secundario: #121212;
+    /* Color oscuro para contraste en botones */
+}
+
+/* ============================================== */
+/* II. ESTILOS BASE */
+/* ============================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: var(--navbar-height);
+    padding-left: 0;
+    transition: padding-left 0.3s ease;
+
+    font-family: 'Montserrat', sans-serif;
+    background-color: #cbcbcb;
+    color: var(--color-blanco);
+    line-height: 1.6;
+}
+
+/* ============================================== */
+/* III. NAVBAR y SIDEBAR */
+/* ============================================== */
+/* (El código de Navbar y Sidebar se mantiene igual) */
+.navbar {
+    background-color: var(--color-bg-mid);
+    height: var(--navbar-height);
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.navbar-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.nav-brand {
+    color: var(--color-blanco);
+    font-size: 1.5em;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--color-primario);
+}
+
+.hamburger-btn {
+    background: none;
+    border: none;
+    color: var(--color-primario);
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+/* --- SIDEBAR --- */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: var(--sidebar-width);
+    height: 100vh;
+    background-color: var(--color-bg-mid);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    z-index: 999;
+    padding-top: var(--navbar-height);
+    border-right: 1px solid #333;
+}
+
+.sidebar.visible {
+    transform: translateX(0);
+}
+
+.sidebar-close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: var(--color-text-muted);
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 20px 0;
+}
+
+.sidebar-item a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 20px;
+    color: var(--color-text-muted);
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar-item a:hover {
+    background-color: #2a2a2a;
+    color: var(--color-blanco);
+}
+
+
+/* Base del Documento */
+h1,
+h2,
+h3 {
+    font-family: 'Archivo Black', 'Montserrat', sans-serif;
+    font-weight: 100;
+    color: var(--color-blanco);
+    margin: 2px;
+}
+
+.page-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0));
+    margin: 50px 0;
+}
+
+
+/* ============================================== */
+/* I. CABECERA, BANNER Y RESUMEN (FINAL CORREGIDO) */
+/* ============================================== */
+.game-header {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 100px;
+
+    background-color: var(--color-bg-mid);
+    padding: 35px;
+
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+}
+
+/* A. CARRUSEL Y MINIATURAS (Se mantiene) */
+.banner-area {
+    flex-grow: 1;
+    min-height: 400px;
+}
+
+.main-carousel {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.carousel-item {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.carousel-item.active {
+    opacity: 1;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.carousel-thumbnails {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 5px 0;
+}
+
+.thumb {
+    width: 100px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    opacity: 0.7;
+    border: 3px solid transparent;
+    transition: opacity 0.3s, border-color 0.3s, transform 0.2s;
+}
+
+.thumb.active,
+.thumb:hover {
+    opacity: 1;
+    border-color: var(--color-primario);
+    transform: scale(1.05);
+}
+
+.cta-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 4px 0 20px 0;
+    width: 100%;
+}
+
+.btn-buy {
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    border: none;
+    padding: 14px 25px;
+    font-size: 1.15em;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(255, 170, 42, 0.6);
+}
+
+.btn-buy:hover {
+    background-color: #e69124;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 170, 42, 0.8);
+}
+
+.btn-wishlist {
+    background-color: transparent;
+    color: var(--color-primario);
+    border: 2px solid var(--color-primario);
+    padding: 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.btn-wishlist:hover {
+    background-color: var(--color-primario);
+    color: var(--color-bg-dark);
+}
+
+/* Rating Badge (PEGI/ESRB) */
+.rating-badge {
+    margin: 0;
+    font-size: 0.9em;
+    padding: 20px 0 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--color-text-muted);
+    width: 100%;
+    text-align: left;
+}
+
+.rating-box {
+    display: inline-block;
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    font-weight: 900;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-right: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+.game-summary {
+    width: 320px;
+    padding: 0 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* Alinea todo a la izquierda */
+}
+
+.game-cover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
+.game-summary h1 {
+    font-size: 2.2em;
+    color: var(--color-blanco);
+    margin-bottom: 10px;
+    text-align: left;
+    width: 100%;
+}
+
+.metadata {
+    font-size: 0.9em;
+    color: var(--color-text-muted);
+    margin: 15px 0;
+    text-align: left;
+    width: 100%;
+}
+
+/* 🏆 CONTENEDOR DE INFO: Para controlar el espaciado del bloque de sinopsis */
+.game-info-block {
+    /* Define el espaciado (25px arriba y abajo) */
+    margin: 25px 0;
+    width: 100%;
+}
+
+.short-synopsis {
+    font-size: 1em;
+    /* !! CORRECCIÓN CLAVE: Asegura que el texto sea blanco !! */
+    color: var(--color-blanco);
+
+    /* Quitamos el margen, ahora lo controla .game-info-block */
+    margin: 0;
+    text-align: left;
+    width: 100%;
+    /* Asegura el ajuste de texto */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    overflow: visible;
+}
+
+
+
+/* Botones CTA */
+
+
+/* ============================================== */
+/* II. CONTENIDO PRINCIPAL Y ETIQUETAS */
+/* ============================================== */
+.game-content {
+    background-color: var(--color-bg-mid);
+    padding: 45px;
+
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+}
+
+/* Título de sección "Acerca del Juego" */
+.details-section h2 {
+    color: var(--color-primario);
+    border-bottom: 2px solid rgba(255, 170, 42, 0.4);
+    padding: 10px;
+    margin: 14px;
+    font-size: 1.8em;
+}
+
+/* Etiquetas (Tags) Dinámicas */
+.tags-list {
+    margin: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tag {
+    background-color: #2e2e2e;
+    color: var(--color-text-muted);
+    padding: 8px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid #444;
+}
+
+.tag:hover {
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    transform: translateY(-3px);
+    border-color: var(--color-primario);
+    box-shadow: 0 4px 10px rgba(255, 170, 42, 0.4);
+}
+
+/* Estilo para el texto dentro del contenido principal para que no sea tan ancho */
+.game-content p {
+    color: var(--color-blanco);
+    font-size: 1.1em;
+    /* Limita el ancho del texto largo a un tamaño legible */
+    max-width: 900px;
+    margin: 15px 14px;
+}
+
+
+/* ============================================== */
+/* ESTILOS ADICIONALES: Bloque de Precio (Epic Style) */
+/* ============================================== */
+
+.price-info {
+    display: flex; 
+    align-items: center;
+    width: 100%;
+    
+    margin: 15px 0 25px 0; 
+    
+    padding-top: 15px; 
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+}
+
+.discount-percent {
+    
+    background-color: var(--color-primario); 
+    color: var(--color-bg-mid); 
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    margin-right: 15px;
+}
+
+.original-price {
+    font-size: 1em;
+    color: var(--color-text-muted); 
+    text-decoration: line-through; 
+    margin-right: 10px;
+}
+
+.current-price {
+    font-size: 1.4em; 
+    font-weight: 900;
+    color: var(--color-blanco); 
+}
+
+
+/* ============================================== */
+/* III. CALIFICACIÓN Y RESEÑAS */
+/* ============================================== */
+.reviews-section h2 {
+    color: var(--color-primario);
+    border-bottom: 2px solid var(--color-primario);
+    padding: 10px;
+    margin: 14px;
+    font-size: 1.8em;
+}
+
+/* Contenedor Principal de Puntuación */
+.review-summary {
+    display: flex;
+    gap: 60px;
+    padding: 40px;
+
+    margin-bottom: 50px;
+
+    align-items: center;
+    background-color: #000000;
+
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+/* A. Columna Izquierda: Puntuación General */
+.score-box {
+    width: 300px;
+    text-align: center;
+    padding-right: 40px;
+    border-right: 2px dashed #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.score-status {
+    display: inline-block;
+    font-size: 1.2em;
+    font-weight: 900;
+    padding: 6px 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    background-color: var(--color-mixed);
+    color: var(--color-secundario);
+}
+
+.score-count {
+    display: block;
+    font-size: 5em;
+    font-weight: 900;
+    color: var(--color-primario);
+    text-shadow: 0 0 15px rgba(255, 170, 42, 0.8);
+    line-height: 1;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.score-box small {
+    color: var(--color-text-muted);
+    font-size: 1em;
+    margin-bottom: 20px;
+    max-width: 250px;
+    text-align: center;
+}
+
+.btn-review-write {
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    border: none;
+    padding: 12px 25px;
+    font-weight: 900;
+    border-radius: 8px;
+    margin-top: 30px;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    box-shadow: 0 4px 15px rgba(255, 170, 42, 0.6);
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* B. Columna Derecha: Desglose de Barras */
+.rating-breakdown {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    padding-top: 10px;
+}
+
+.rating-bar-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 1em;
+}
+
+.rating-bar-item .label {
+    width: 100px;
+    text-align: right;
+    margin-right: 20px;
+    color: var(--color-text-muted);
+    font-weight: 700;
+}
+
+.bar-bg {
+    flex-grow: 1;
+    height: 15px;
+    background-color: #333;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.bar-fill {
+    height: 100%;
+    /* Positivas (Ahora Naranja) */
+    background: linear-gradient(135deg, var(--color-positive), #e69124);
+    transition: width 1s cubic-bezier(0.25, 0.1, 0.25, 1);
+    border-radius: 8px 0 0 8px;
+    box-shadow: 0 0 10px rgba(255, 170, 42, 0.6);
+    /* Sombra de Naranja */
+}
+
+.bar-fill.mixed-fill {
+    /* Mixtas (Naranja más claro) */
+    background: linear-gradient(135deg, var(--color-mixed), #d68f29);
+    box-shadow: 0 0 10px rgba(240, 173, 78, 0.5);
+}
+
+.bar-fill.negative-fill {
+    /* Negativas (Ahora Gris) */
+    background: linear-gradient(135deg, var(--color-negative), #666);
+    box-shadow: 0 0 10px rgba(138, 138, 138, 0.5);
+    /* Sombra de Gris */
+}
+
+.rating-bar-item .percent {
+    width: 50px;
+    text-align: right;
+    margin-left: 20px;
+    font-weight: 900;
+    color: var(--color-blanco);
+}
+
+/* C. Reseñas Destacadas */
+.reviews__filters h3 {
+    color: var(--color-blanco);
+    margin-bottom: 20px;
+}
+
+/* Filtros de Reseñas (Más Útiles / Más Recientes) */
+.review-filters {
+    margin-bottom: 20px;
+}
+
+.review-filters button {
+    background-color: transparent;
+    color: var(--color-text-muted);
+    border: 1px solid #333;
+    padding: 8px 15px;
+    margin-right: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.review-filters button.active,
+.review-filters button:hover {
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    border-color: var(--color-primario);
+}
+
+/* Tarjeta de Reseña */
+.review-card {
+    background-color: var(--color-bg-mid);
+    border-left: 6px solid var(--color-positive);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.review-header {
+    margin-bottom: 10px;
+    font-size: 0.9em;
+}
+
+.user-name {
+    font-weight: 900;
+    color: var(--color-primario);
+}
+
+.review-status.recommended {
+    color: var(--color-positive);
+    font-weight: 700;
+    margin-left: 8px;
+}
+
+.review-date {
+    color: var(--color-text-muted);
+    font-style: italic;
+}
+
+/* Botones de Utilidad (Sí/No) */
+.review-utility {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: var(--color-text-muted);
+    display: flex;
+    align-items: center;
+}
+
+.btn-utility {
+    background-color: #333;
+    color: var(--color-blanco);
+    border: 1px solid #555;
+    padding: 5px 10px;
+    margin-left: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-utility:hover {
+    background-color: #444;
+    transform: translateY(-1px);
+}
+
+/* Botón VER TODAS LAS RESEÑAS */
+.btn-more-reviews {
+    display: block;
+    width: 100%;
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+
+    margin-bottom: 50px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(255, 170, 42, 0.5);
+}
+
+.btn-more-reviews:hover {
+    background-color: #e69124;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 170, 42, 0.7);
+}
+
+
+/* ============================================== */
+/* III. NUEVA SECCIÓN: DEJAR RESEÑA Y COMENTARIOS */
+/* ============================================== */
+.comment-section {
+    padding: 40px;
+    background-color: #000000;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.comment-section h2 {
+    color: var(--color-primario);
+    font-size: 2em;
+    border-bottom: 3px solid var(--color-primario);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+.review-form-container {
+    background-color: var(--color-bg-dark);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+/* --- Calificación por Estrellas --- */
+.rating-stars {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    font-weight: 700;
+    color: var(--color-blanco);
+}
+
+.stars-list {
+    display: flex;
+    gap: 5px;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+.star-icon {
+    color: var(--color-text-muted);
+    transition: color 0.2s;
+}
+
+.star-icon.hovered,
+.star-icon.active {
+    color: var(--color-primario);
+}
+
+.rating-text {
+    font-size: 0.9em;
+    font-weight: 400;
+    color: var(--color-text-muted);
+}
+
+/* --- Área de Texto de la Reseña --- */
+#review-text {
+    width: 100%;
+    background-color: var(--color-bg-mid);
+    border: 1px solid #444;
+    color: var(--color-blanco);
+    padding: 15px;
+    border-radius: 6px;
+    resize: vertical;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+#review-text:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 5px rgba(255, 170, 42, 0.5);
+}
+
+/* --- Acciones y Botón de Publicar --- */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.checkbox-label {
+    color: var(--color-text-muted);
+    font-size: 0.9em;
+    cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: var(--color-primario);
+}
+
+.btn-submit-review {
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(255, 170, 42, 0.4);
+}
+
+.btn-submit-review:hover {
+    background-color: #e69124;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 170, 42, 0.6);
+}
+
+/* ============================================== */
+/* IV. REQUISITOS DEL SISTEMA */
+/* ============================================== */
+.requirements-section h2 {
+    color: var(--color-primario);
+    border-bottom: 2px solid var(--color-primario);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+.req-columns {
+    display: flex;
+    gap: 40px;
+    padding: 20px 0;
+}
+
+.req-min,
+.req-rec {
+    flex: 1;
+    background-color: #000000;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.req-min h3 {
+    color: var(--color-text-muted);
+    margin-bottom: 15px;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+    padding-bottom: 8px;
+}
+
+.req-rec h3 {
+    color: var(--color-primario);
+    margin-bottom: 15px;
+    border-bottom: 1px dashed var(--color-primario);
+    padding-bottom: 8px;
+}
+
+.req-columns ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.req-columns li {
+    margin-bottom: 10px;
+    font-size: 0.95em;
+}
+
+.req-columns li strong {
+    color: var(--color-primario);
+    display: inline-block;
+    min-width: 80px;
+}
+
+/* ============================================== */
+/* V. RESPONSIVE DESIGN */
+/* ============================================== */
+@media (max-width: 1000px) {
+    .game-header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .game-summary {
+        width: 100%;
+        max-width: none;
+    }
+
+    .review-summary {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .score-box {
+        width: 100%;
+        border-right: none;
+        padding-right: 0;
+        border-bottom: 2px dashed #333;
+        padding-bottom: 20px;
+    }
+
+    .rating-breakdown {
+        width: 100%;
+    }
+
+    .req-columns {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 600px) {
+    .rating-stars {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .btn-submit-review {
+        width: 100%;
+    }
+}
