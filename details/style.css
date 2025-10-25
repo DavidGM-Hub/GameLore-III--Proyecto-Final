@@ -1,991 +1,944 @@
-/* ============================================== */
-/* 0. VARIABLES Y RESET GENERAL */
-/* ============================================== */
-/* ============================================== */
-/* I. VARIABLES CSS (IMPORTANTE) */
-/* ============================================== */
-:root {
-    /* Dimensiones */
-    --navbar-height: 60px;
-    --sidebar-width: 240px;
-
-    /* Colores */
-    --color-bg-dark: #121212;
-    /* Fondo principal (negro oscuro) */
-    --color-bg-mid: #1e1e1e;
-    /* Fondo de navbar/sidebar/secciones */
-    --color-primario: #ff8c00;
-    /* Naranja (botones, hamburguesa) */
-    --color-blanco: #ffffff;
-    /* Texto principal */
-    --color-text-muted: #aaaaaa;
-    /* Texto de enlaces/categorías */
-    --color-hover: #ffad33;
-    /* Naranja más claro para hover */
-
-    /* Colores Adicionales para Reviews */
-    --color-positive: #ff8c00;
-    /* Naranja para recomendado */
-    --color-mixed: #ffd700;
-    /* Amarillo para mixto (Opcional) */
-    --color-negative: #8a8a8a;
-    /* Gris para no recomendado */
-    --color-secundario: #121212;
-    /* Color oscuro para contraste en botones */
-}
-
-/* ============================================== */
-/* II. ESTILOS BASE */
-/* ============================================== */
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+
+html,
+body {
+    font-family: 'Poppins', sans-serif;
 }
 
 body {
-    padding-top: var(--navbar-height);
-    padding-left: 0;
-    transition: padding-left 0.3s ease;
-
-    font-family: 'Montserrat', sans-serif;
-    background-color: #cbcbcb;
-    color: var(--color-blanco);
+    background-color: var(--bg-dark-body);
+    /* Fondo más oscuro */
+    color: var(--color-text-light);
     line-height: 1.6;
+    min-height: 100vh;
 }
 
-/* ============================================== */
-/* III. NAVBAR y SIDEBAR */
-/* ============================================== */
-/* (El código de Navbar y Sidebar se mantiene igual) */
-.navbar {
-    background-color: var(--color-bg-mid);
-    height: var(--navbar-height);
-    width: 100%;
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 1000;
-    display: flex;
-    align-items: center;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
-}
-
-.navbar-container {
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 20px;
-}
-
-.nav-brand {
-    color: var(--color-blanco);
-    font-size: 1.5em;
-    font-weight: 900;
+a {
+    color: var(--color-text-light);
     text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-.nav-menu {
-    list-style: none;
-    display: flex;
-    gap: 25px;
+a:hover {
+    color: var(--color-hover);
+    /* Usamos el naranja más claro */
 }
 
-.nav-link {
-    color: var(--color-text-muted);
-    text-decoration: none;
-    font-weight: 700;
-    transition: color 0.3s;
-}
-
-.nav-link:hover,
-.nav-link.active {
-    color: var(--color-primario);
-}
-
-.hamburger-btn {
-    background: none;
-    border: none;
-    color: var(--color-primario);
-    font-size: 1.5em;
-    cursor: pointer;
-}
-
-/* --- SIDEBAR --- */
-.sidebar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: var(--sidebar-width);
-    height: 100vh;
-    background-color: var(--color-bg-mid);
-    transform: translateX(-100%);
-    transition: transform 0.3s ease;
-    z-index: 999;
-    padding-top: var(--navbar-height);
-    border-right: 1px solid #333;
-}
-
-.sidebar.visible {
-    transform: translateX(0);
-}
-
-.sidebar-close-btn {
-    position: absolute;
-    top: 15px;
-    right: 15px;
-    background: none;
-    border: none;
-    color: var(--color-text-muted);
-    font-size: 1.5em;
-    cursor: pointer;
-}
-
-.sidebar-menu {
-    list-style: none;
-    padding: 20px 0;
-}
-
-.sidebar-item a {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding: 12px 20px;
-    color: var(--color-text-muted);
-    text-decoration: none;
-    font-weight: 700;
-    transition: background-color 0.3s, color 0.3s;
-}
-
-.sidebar-item a:hover {
-    background-color: #2a2a2a;
-    color: var(--color-blanco);
-}
-
-
-/* Base del Documento */
 h1,
 h2,
 h3 {
-    font-family: 'Archivo Black', 'Montserrat', sans-serif;
-    font-weight: 100;
-    color: var(--color-blanco);
-    margin: 2px;
-}
-
-.page-container {
-    max-width: 1400px;
-    margin: 0 auto;
-    padding: 30px 20px;
-}
-
-hr {
-    border: 0;
-    height: 1px;
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0));
-    margin: 50px 0;
-}
-
-
-/* ============================================== */
-/* I. CABECERA, BANNER Y RESUMEN (FINAL CORREGIDO) */
-/* ============================================== */
-.game-header {
-    display: flex;
-    gap: 40px;
-    margin-bottom: 100px;
-
-    background-color: var(--color-bg-mid);
-    padding: 35px;
-
-    border-radius: 12px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
-}
-
-/* A. CARRUSEL Y MINIATURAS (Se mantiene) */
-.banner-area {
-    flex-grow: 1;
-    min-height: 400px;
-}
-
-.main-carousel {
-    position: relative;
-    width: 100%;
-    height: 350px;
-    overflow: hidden;
-    border-radius: 8px;
-    margin-bottom: 10px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-}
-
-.carousel-item {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    opacity: 0;
-    transition: opacity 1s ease-in-out;
-}
-
-.carousel-item.active {
-    opacity: 1;
-}
-
-.carousel-item img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.carousel-thumbnails {
-    display: flex;
-    gap: 10px;
-    overflow-x: auto;
-    padding: 5px 0;
-}
-
-.thumb {
-    width: 100px;
-    height: 60px;
-    object-fit: cover;
-    border-radius: 4px;
-    cursor: pointer;
-    opacity: 0.7;
-    border: 3px solid transparent;
-    transition: opacity 0.3s, border-color 0.3s, transform 0.2s;
-}
-
-.thumb.active,
-.thumb:hover {
-    opacity: 1;
-    border-color: var(--color-primario);
-    transform: scale(1.05);
-}
-
-.cta-actions {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin: 4px 0 20px 0;
-    width: 100%;
-}
-
-.btn-buy {
-    background-color: var(--color-primario);
-    color: var(--color-secundario);
-    border: none;
-    padding: 14px 25px;
-    font-size: 1.15em;
     font-weight: 700;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    text-transform: uppercase;
-    box-shadow: 0 4px 15px rgba(255, 170, 42, 0.6);
+    /* Sombra ligera para dar profundidad */
+    text-shadow: 1px 1px 3px var(--dark-shadow);
 }
 
-.btn-buy:hover {
-    background-color: #e69124;
-    transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(255, 170, 42, 0.8);
+.orange {
+    color: var(--color-primary);
 }
 
-.btn-wishlist {
-    background-color: transparent;
-    color: var(--color-primario);
-    border: 2px solid var(--color-primario);
-    padding: 14px;
-    border-radius: 8px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    text-transform: uppercase;
-}
 
-.btn-wishlist:hover {
-    background-color: var(--color-primario);
-    color: var(--color-bg-dark);
-}
+:root {
+    /* Paleta Original (Usada por Navbar/Sidebar) */
+    --color-primary: #ff6600;
+    --color-background: #1a1a1a;
+    --color-text-light: #ffffff;
+    --color-card-bg: #282828;
+    --color-hover: #ff8533;
 
-/* Rating Badge (PEGI/ESRB) */
-.rating-badge {
-    margin: 0;
-    font-size: 0.9em;
-    padding: 20px 0 0 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    color: var(--color-text-muted);
-    width: 100%;
-    text-align: left;
-}
 
-.rating-box {
-    display: inline-block;
-    background-color: var(--color-primario);
-    color: var(--color-secundario);
-    font-weight: 900;
-    padding: 4px 8px;
-    border-radius: 4px;
-    margin-right: 8px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --bg-dark-body: #121212;
+    /* Un negro más profundo para el fondo */
+    --color-text-secondary: #aaaaaa;
+    /* Texto grisáceo para descripciones */
+    --border-color: #333333;
+    /* Borde sutil para contenedores */
+    --orange-glow: rgba(255, 102, 0, 0.3);
+    /* Brillo Naranja */
+    --dark-shadow: rgba(0, 0, 0, 0.4);
+    /* Sombra de profundidad */
+    --border-radius-main: 12px;
+    /* Bordes redondeados grandes */
+    --border-radius-small: 8px;
+    /* Bordes redondeados pequeños */
 }
 
 
 
 
-.game-summary {
-    width: 320px;
-    padding: 0 20px;
-    box-sizing: border-box;
 
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    /* Alinea todo a la izquierda */
-}
 
-.game-cover {
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-    margin: 8px 0;
-}
-
-.game-summary h1 {
-    font-size: 2.2em;
-    color: var(--color-blanco);
-    margin-bottom: 10px;
-    text-align: left;
-    width: 100%;
-}
-
-.metadata {
-    font-size: 0.9em;
-    color: var(--color-text-muted);
-    margin: 15px 0;
-    text-align: left;
-    width: 100%;
-}
-
-/* 🏆 CONTENEDOR DE INFO: Para controlar el espaciado del bloque de sinopsis */
-.game-info-block {
-    /* Define el espaciado (25px arriba y abajo) */
-    margin: 25px 0;
-    width: 100%;
-}
-
-.short-synopsis {
-    font-size: 1em;
-    /* !! CORRECCIÓN CLAVE: Asegura que el texto sea blanco !! */
-    color: var(--color-blanco);
-
-    /* Quitamos el margen, ahora lo controla .game-info-block */
-    margin: 0;
-    text-align: left;
-    width: 100%;
-    /* Asegura el ajuste de texto */
-    word-wrap: break-word;
-    overflow-wrap: break-word;
-    overflow: visible;
-}
-
-
-
-/* Botones CTA */
-
-
-/* ============================================== */
-/* II. CONTENIDO PRINCIPAL Y ETIQUETAS */
-/* ============================================== */
-.game-content {
-    background-color: var(--color-bg-mid);
-    padding: 45px;
-
-    border-radius: 12px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
-}
-
-/* Título de sección "Acerca del Juego" */
-.details-section h2 {
-    color: var(--color-primario);
-    border-bottom: 2px solid rgba(255, 170, 42, 0.4);
-    padding: 10px;
-    margin: 14px;
-    font-size: 1.8em;
-}
-
-/* Etiquetas (Tags) Dinámicas */
-.tags-list {
-    margin: 30px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.tag {
-    background-color: #2e2e2e;
-    color: var(--color-text-muted);
-    padding: 8px 18px;
-    border-radius: 25px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    border: 1px solid #444;
-}
-
-.tag:hover {
-    background-color: var(--color-primario);
-    color: var(--color-secundario);
-    transform: translateY(-3px);
-    border-color: var(--color-primario);
-    box-shadow: 0 4px 10px rgba(255, 170, 42, 0.4);
-}
-
-/* Estilo para el texto dentro del contenido principal para que no sea tan ancho */
-.game-content p {
-    color: var(--color-blanco);
-    font-size: 1.1em;
-    /* Limita el ancho del texto largo a un tamaño legible */
-    max-width: 900px;
-    margin: 15px 14px;
-}
-
-
-/* ============================================== */
-/* ESTILOS ADICIONALES: Bloque de Precio (Epic Style) */
-/* ============================================== */
-
-.price-info {
-    display: flex; 
-    align-items: center;
-    width: 100%;
-    
-    margin: 15px 0 25px 0; 
-    
-    padding-top: 15px; 
-    border-top: 1px solid rgba(255, 255, 255, 0.1); 
-}
-
-.discount-percent {
-    
-    background-color: var(--color-primario); 
-    color: var(--color-bg-mid); 
-    font-weight: 700;
-    padding: 4px 8px;
-    border-radius: 4px;
-    font-size: 0.9em;
-    margin-right: 15px;
-}
-
-.original-price {
-    font-size: 1em;
-    color: var(--color-text-muted); 
-    text-decoration: line-through; 
-    margin-right: 10px;
-}
-
-.current-price {
-    font-size: 1.4em; 
-    font-weight: 900;
-    color: var(--color-blanco); 
-}
-
-
-/* ============================================== */
-/* III. CALIFICACIÓN Y RESEÑAS */
-/* ============================================== */
-.reviews-section h2 {
-    color: var(--color-primario);
-    border-bottom: 2px solid var(--color-primario);
-    padding: 10px;
-    margin: 14px;
-    font-size: 1.8em;
-}
-
-/* Contenedor Principal de Puntuación */
-.review-summary {
-    display: flex;
-    gap: 60px;
-    padding: 40px;
-
-    margin-bottom: 50px;
-
-    align-items: center;
-    background-color: #000000;
-
-    border-radius: 12px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
-}
-
-/* A. Columna Izquierda: Puntuación General */
-.score-box {
-    width: 300px;
-    text-align: center;
-    padding-right: 40px;
-    border-right: 2px dashed #333;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.score-status {
-    display: inline-block;
-    font-size: 1.2em;
-    font-weight: 900;
-    padding: 6px 15px;
-    border-radius: 8px;
-    margin-bottom: 15px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
-    background-color: var(--color-mixed);
-    color: var(--color-secundario);
-}
-
-.score-count {
-    display: block;
-    font-size: 5em;
-    font-weight: 900;
-    color: var(--color-primario);
-    text-shadow: 0 0 15px rgba(255, 170, 42, 0.8);
-    line-height: 1;
-    margin-bottom: 10px;
-    transition: transform 0.3s ease;
-}
-
-.score-box small {
-    color: var(--color-text-muted);
-    font-size: 1em;
-    margin-bottom: 20px;
-    max-width: 250px;
-    text-align: center;
-}
-
-.btn-review-write {
-    background-color: var(--color-primario);
-    color: var(--color-secundario);
-    border: none;
-    padding: 12px 25px;
-    font-weight: 900;
-    border-radius: 8px;
-    margin-top: 30px;
-
-    cursor: pointer;
-    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
-    text-transform: uppercase;
-    letter-spacing: 0.8px;
-    box-shadow: 0 4px 15px rgba(255, 170, 42, 0.6);
-
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-}
-
-/* B. Columna Derecha: Desglose de Barras */
-.rating-breakdown {
-    flex-grow: 1;
-    display: flex;
-    flex-direction: column;
-    padding-top: 10px;
-}
-
-.rating-bar-item {
-    display: flex;
-    align-items: center;
-    margin-bottom: 20px;
-    font-size: 1em;
-}
-
-.rating-bar-item .label {
-    width: 100px;
-    text-align: right;
-    margin-right: 20px;
-    color: var(--color-text-muted);
-    font-weight: 700;
-}
-
-.bar-bg {
-    flex-grow: 1;
-    height: 15px;
-    background-color: #333;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.5);
-}
-
-.bar-fill {
-    height: 100%;
-    /* Positivas (Ahora Naranja) */
-    background: linear-gradient(135deg, var(--color-positive), #e69124);
-    transition: width 1s cubic-bezier(0.25, 0.1, 0.25, 1);
-    border-radius: 8px 0 0 8px;
-    box-shadow: 0 0 10px rgba(255, 170, 42, 0.6);
-    /* Sombra de Naranja */
-}
-
-.bar-fill.mixed-fill {
-    /* Mixtas (Naranja más claro) */
-    background: linear-gradient(135deg, var(--color-mixed), #d68f29);
-    box-shadow: 0 0 10px rgba(240, 173, 78, 0.5);
-}
-
-.bar-fill.negative-fill {
-    /* Negativas (Ahora Gris) */
-    background: linear-gradient(135deg, var(--color-negative), #666);
-    box-shadow: 0 0 10px rgba(138, 138, 138, 0.5);
-    /* Sombra de Gris */
-}
-
-.rating-bar-item .percent {
-    width: 50px;
-    text-align: right;
-    margin-left: 20px;
-    font-weight: 900;
-    color: var(--color-blanco);
-}
-
-/* C. Reseñas Destacadas */
-.reviews__filters h3 {
-    color: var(--color-blanco);
-    margin-bottom: 20px;
-}
-
-/* Filtros de Reseñas (Más Útiles / Más Recientes) */
-.review-filters {
-    margin-bottom: 20px;
-}
-
-.review-filters button {
-    background-color: transparent;
-    color: var(--color-text-muted);
-    border: 1px solid #333;
-    padding: 8px 15px;
-    margin-right: 10px;
-    border-radius: 4px;
-    cursor: pointer;
-    font-weight: 700;
-    transition: all 0.3s ease;
-}
-
-.review-filters button.active,
-.review-filters button:hover {
-    background-color: var(--color-primario);
-    color: var(--color-secundario);
-    border-color: var(--color-primario);
-}
-
-/* Tarjeta de Reseña */
-.review-card {
-    background-color: var(--color-bg-mid);
-    border-left: 6px solid var(--color-positive);
-    padding: 20px;
-    border-radius: 8px;
-    margin-bottom: 25px;
-}
-
-.review-header {
-    margin-bottom: 10px;
-    font-size: 0.9em;
-}
-
-.user-name {
-    font-weight: 900;
-    color: var(--color-primario);
-}
-
-.review-status.recommended {
-    color: var(--color-positive);
-    font-weight: 700;
-    margin-left: 8px;
-}
-
-.review-date {
-    color: var(--color-text-muted);
-    font-style: italic;
-}
-
-/* Botones de Utilidad (Sí/No) */
-.review-utility {
-    margin-top: 15px;
-    font-size: 0.9em;
-    color: var(--color-text-muted);
-    display: flex;
-    align-items: center;
-}
-
-.btn-utility {
-    background-color: #333;
-    color: var(--color-blanco);
-    border: 1px solid #555;
-    padding: 5px 10px;
-    margin-left: 10px;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: background-color 0.2s, transform 0.1s;
-}
-
-.btn-utility:hover {
-    background-color: #444;
-    transform: translateY(-1px);
-}
-
-/* Botón VER TODAS LAS RESEÑAS */
-.btn-more-reviews {
-    display: block;
-    width: 100%;
-    background-color: var(--color-primario);
-    color: var(--color-secundario);
-    border: none;
-    padding: 15px;
-    border-radius: 8px;
-
-    margin-bottom: 50px;
-    cursor: pointer;
-    font-size: 1.1em;
-    font-weight: 700;
-
-    text-transform: uppercase;
-    transition: all 0.3s ease;
-    text-align: center;
-    box-shadow: 0 6px 20px rgba(255, 170, 42, 0.5);
-}
-
-.btn-more-reviews:hover {
-    background-color: #e69124;
-    transform: translateY(-3px);
-    box-shadow: 0 8px 25px rgba(255, 170, 42, 0.7);
-}
-
-
-/* ============================================== */
-/* III. NUEVA SECCIÓN: DEJAR RESEÑA Y COMENTARIOS */
-/* ============================================== */
-.comment-section {
-    padding: 40px;
-    background-color: #000000;
-    border-radius: 12px;
-    margin-bottom: 40px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
-}
-
-.comment-section h2 {
-    color: var(--color-primario);
-    font-size: 2em;
-    border-bottom: 3px solid var(--color-primario);
-    padding-bottom: 10px;
-    margin-bottom: 30px;
-}
-
-.review-form-container {
-    background-color: var(--color-bg-dark);
-    padding: 30px;
-    border-radius: 8px;
-    border: 1px solid #333;
-}
-
-/* --- Calificación por Estrellas --- */
-.rating-stars {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-bottom: 20px;
-    font-size: 1.1em;
-    font-weight: 700;
-    color: var(--color-blanco);
-}
-
-.stars-list {
-    display: flex;
-    gap: 5px;
-    font-size: 1.5em;
-    cursor: pointer;
-}
-
-.star-icon {
-    color: var(--color-text-muted);
-    transition: color 0.2s;
-}
-
-.star-icon.hovered,
-.star-icon.active {
-    color: var(--color-primario);
-}
-
-.rating-text {
-    font-size: 0.9em;
-    font-weight: 400;
-    color: var(--color-text-muted);
-}
-
-/* --- Área de Texto de la Reseña --- */
-#review-text {
-    width: 100%;
-    background-color: var(--color-bg-mid);
-    border: 1px solid #444;
-    color: var(--color-blanco);
-    padding: 15px;
-    border-radius: 6px;
-    resize: vertical;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1em;
-    transition: border-color 0.3s;
-}
-
-#review-text:focus {
-    outline: none;
-    border-color: var(--color-primario);
-    box-shadow: 0 0 5px rgba(255, 170, 42, 0.5);
-}
-
-/* --- Acciones y Botón de Publicar --- */
-.form-actions {
+/* =========================================================
+=== ❗ SECCIÓN INTOCABLE (NAVBAR Y SIDEBAR) ❗ ===
+=========================================================
+  Tu código original para .navbar y .sidebar 
+  se mantiene 100% intacto, como pediste.
+=========================================================
+*/
+
+/** Navbar funcional **/
+.navbar {
+    background-color: var(--color-card-bg);
+    padding: 15px 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
 }
 
-.checkbox-label {
-    color: var(--color-text-muted);
-    font-size: 0.9em;
-    cursor: pointer;
-}
-
-.checkbox-label input[type="checkbox"] {
-    margin-right: 8px;
-    accent-color: var(--color-primario);
-}
-
-.btn-submit-review {
-    background-color: var(--color-primario);
-    color: var(--color-secundario);
-    border: none;
-    padding: 10px 20px;
-    font-size: 1em;
+.logo a {
+    font-size: 1.8rem;
     font-weight: 700;
-    border-radius: 6px;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    font-size: 1rem;
+    padding: 5px 0;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--color-primary);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.menu-toggle {
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+    /* Oculto en escritorio */
+}
+
+/** Sidebar interactivo **/
+.sidebar {
+    background-color: var(--color-card-bg);
+    padding: 20px;
+    position: fixed;
+    top: 60px;
+    /* Debajo de la navbar */
+    left: 0;
+    width: 250px;
+    height: calc(100% - 60px);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    z-index: 900;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.5);
+    display: none;
+    /* Oculto por defecto en escritorio, se muestra en móvil con media query */
+}
+
+/* Solo se aplica en móvil, el script de JS lo activa */
+.sidebar.active {
+    transform: translateX(0);
+}
+
+.sidebar h2 {
+    color: var(--color-primary);
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--color-primary);
+    padding-bottom: 5px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px 5px;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+.sidebar i {
+    margin-right: 10px;
+}
+
+/* =========================================================
+=== 🚀 INICIO DEL REDISEÑO GAMER-ANIME 🚀 ===
+=========================================================
+*/
+
+/** --- 3. Contenido Principal y Layout --- **/
+.game-page-container {
+    padding: 30px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.game-header {
+    margin-bottom: 40px;
+}
+
+.game-banner-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: var(--border-radius-main);
+    /* Redondeado */
+    overflow: hidden;
+}
+
+.game-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.game-title-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+    padding: 20px 30px;
+}
+
+.game-title-overlay h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+/* Resumen y Acciones */
+.game-summary-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: flex-start;
+    margin-top: 25px;
+    /* Espacio post-carrusel */
+}
+
+.game-description {
+    flex: 2;
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    /* Texto más suave */
+}
+
+.game-description_p {
+    margin-bottom: 15px;
+}
+
+
+/* "Tarjeta" de Acciones */
+.game-actions {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 300px;/
+}
+
+.price {
+    font-size: 1.8rem;
+    /* Más grande */
+    font-weight: 700;
+    color: var(--color-primary);
+    text-align: center;
+    margin-bottom: 5px;
+    /* Efecto de brillo */
+    text-shadow: 0 0 12px var(--orange-glow);
+}
+
+
+/* --- 5. Carrusel de Imágenes Rediseñado --- */
+/* --- 5. Carrusel de Imágenes Rediseñado (¡CON EFECTO FADE!) --- */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 30px;
+  border-radius: var(--border-radius-main);
+  overflow: hidden;
+  box-shadow: 0 5px 15px var(--dark-shadow);
+  border: 1px solid var(--border-color);
+  /* Definimos una altura fija para evitar saltos de contenido */
+  height: 500px;
+}
+
+.carousel-slides {
+  position: relative; /* Contenedor para los items absolutos */
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-item {
+  position: absolute; /* Apilamos todos los slides */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%; /* Ocupan todo el contenedor */
+  
+  opacity: 0; /* Oculto por defecto */
+  transition: opacity 1s ease-in-out; /* Transición de opacidad (fade) */
+
+  /* Ya no necesitamos esto (era para slide) */
+  /* min-width: 100%; */
+  /* display: none; */
+}
+
+.carousel-item.active {
+  opacity: 1; /* El slide activo es visible */
+  z-index: 10; /* Asegura que esté por encima de los otros */
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%; /* La imagen llena el item */
+  object-fit: cover;
+  display: block;
+}
+
+/* El caption y los dots no necesitan cambios, pero los reposicionamos */
+.carousel-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+  padding: 25px 30px;
+  z-index: 12; /* Por encima del slide activo */
+}
+
+.carousel-caption h1 {
+  font-size: 3.2rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 1);
+  margin: 0;
+}
+
+/* Controles de navegación (flechas) */
+.carousel-control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.3);
+  color: var(--color-text-light);
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 2rem;
+  font-weight: bold;
+  user-select: none;
+  transition: all 0.3s ease;
+  border-radius: var(--border-radius-small);
+  z-index: 12; /* Por encima del slide activo */
+}
+
+.carousel-control:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+  color: var(--color-primary);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.carousel-control.prev {
+  left: 15px;
+}
+
+.carousel-control.next {
+  right: 15px;
+}
+
+/* Indicadores de puntos (dots) */
+.carousel-dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 12; /* Por encima del slide activo */
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background-color: var(--color-primary);
+  transform: scale(1.2);
+  box-shadow: 0 0 8px var(--orange-glow);
+}
+
+.dot:hover {
+  background-color: var(--color-hover);
+}
+
+/* Media Queries para la altura del carrusel FADE */
+@media (max-width: 768px) {
+  .carousel-container {
+    height: 250px; /* Altura más baja en móviles */
+  }
+  .carousel-caption h1 {
+    font-size: 1.8rem;
+    padding: 10px 15px;
+  }
+  .carousel-control {
+    padding: 10px 7px;
+    font-size: 1.5rem;
+  }
+}
+
+
+/** --- 6. Botones Rediseñados --- **/
+.btn-primary,
+.btn-secondary {
+    padding: 14px 20px;
+    /* Más padding vertical */
+    border: none;
+    border-radius: var(--border-radius-small);
+    /* Bordes redondeados */
+    font-size: 1rem;
+    font-weight: 700;
+    /* Más bold */
     cursor: pointer;
     transition: all 0.3s ease;
     text-transform: uppercase;
-    box-shadow: 0 4px 15px rgba(255, 170, 42, 0.4);
-}
-
-.btn-submit-review:hover {
-    background-color: #e69124;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(255, 170, 42, 0.6);
-}
-
-/* ============================================== */
-/* IV. REQUISITOS DEL SISTEMA */
-/* ============================================== */
-.requirements-section h2 {
-    color: var(--color-primario);
-    border-bottom: 2px solid var(--color-primario);
-    padding-bottom: 10px;
-    margin-bottom: 30px;
-    font-size: 1.8em;
-}
-
-.req-columns {
+    /* Estilo gamer */
+    letter-spacing: 0.5px;
+    /* Para alinear iconos (si los tuviera) */
     display: flex;
-    gap: 40px;
-    padding: 20px 0;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
 }
 
-.req-min,
-.req-rec {
-    flex: 1;
-    background-color: #000000;
-    padding: 25px;
-    border-radius: 8px;
-    border: 1px solid #333;
+/* Botón Primario (Naranja) */
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    /* El brillo gamer */
+    box-shadow: 0 4px 15px -2px var(--orange-glow);
 }
 
-.req-min h3 {
-    color: var(--color-text-muted);
-    margin-bottom: 15px;
-    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
-    padding-bottom: 8px;
+.btn-primary:hover {
+    background-color: var(--color-hover);
+    transform: translateY(-3px);
+    /* Efecto de levantar */
+    box-shadow: 0 6px 20px var(--orange-glow);
+    /* Brillo más intenso */
 }
 
-.req-rec h3 {
-    color: var(--color-primario);
-    margin-bottom: 15px;
-    border-bottom: 1px dashed var(--color-primario);
-    padding-bottom: 8px;
+/* Botón Secundario (Estilo "Fantasma") */
+.btn-secondary {
+    background-color: transparent;
+    /* Fondo transparente */
+    color: var(--color-text-light);
+    border: 2px solid var(--border-color);
+    /* Borde sutil */
 }
 
-.req-columns ul {
-    list-style: none;
-    padding-left: 0;
+.btn-secondary:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-background);
+    /* Invierte colores */
+    transform: translateY(-3px);
 }
 
-.req-columns li {
-    margin-bottom: 10px;
-    font-size: 0.95em;
+/** --- 7. Separador de Secciones --- **/
+.section-divider {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0), var(--color-primary), rgba(255, 255, 255, 0));
+    margin: 40px 0;
+    opacity: 0.7;
+    /* Más sutil */
 }
 
-.req-columns li strong {
-    color: var(--color-primario);
+
+/** --- 8. Sección de Calificaciones y Reseñas --- **/
+.ratings-reviews h2,
+.system-requirements h2 {
+    color: var(--color-text-light);
+    /* Título en blanco */
+    margin-bottom: 25px;
+    font-size: 2rem;
+    /* Línea de acento inferior */
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--color-primary);
     display: inline-block;
-    min-width: 80px;
 }
 
-/* ============================================== */
-/* V. RESPONSIVE DESIGN */
-/* ============================================== */
-@media (max-width: 1000px) {
-    .game-header {
-        flex-direction: column;
-        gap: 20px;
+.rating-summary {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.score-box {
+    background-color: var(--color-card-bg);
+    padding: 15px 25px;
+    border-radius: var(--border-radius-main);
+    font-size: 1.2rem;
+    font-weight: 600;
+    border: 1px solid var(--border-color);
+    /* Borde sutil */
+    box-shadow: 0 4px 10px var(--dark-shadow);
+}
+
+.numeric-rating {
+    font-size: 2.5rem;
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.star-rating {
+    font-size: 1.5rem;
+    color: #444;
+    /* Estrellas vacías más oscuras */
+}
+
+.star-rating .filled {
+    color: var(--color-primary);
+    /* Brillo en las estrellas */
+    text-shadow: 0 0 8px var(--orange-glow);
+}
+
+.game-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.tag-item {
+    background-color: var(--color-card-bg);
+    color: var(--color-text-secondary);
+    padding: 8px 15px;
+    border-radius: 20px;
+    /* Estilo píldora */
+    font-size: 0.9rem;
+    border: 1px solid var(--border-color);
+    /* Borde sutil */
+    transition: all 0.3s ease;
+}
+
+.tag-item:hover {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    border-color: var(--color-primary);
+    transform: scale(1.05);
+    /* Efecto "pop" */
+}
+
+/* Tarjetas de Reseña */
+.reviews-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.review-card {
+    background-color: var(--color-card-bg);
+    padding: 20px;
+    border-radius: var(--border-radius-main);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px var(--dark-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    /* Brillo naranja al pasar el ratón */
+    box-shadow: 0 6px 15px var(--orange-glow);
+    border-color: var(--color-hover);
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border-bottom: 1px dashed var(--border-color);
+    /* Línea discontinua sutil */
+    padding-bottom: 5px;
+}
+
+.user-name {
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.review-stars {
+    font-size: 1rem;
+    color: var(--color-primary);
+}
+
+.review-text {
+    font-style: italic;
+    color: var(--color-text-secondary);
+    font-size: 0.95rem;
+}
+
+/* --- Formulario de Nueva Reseña --- */
+.star-rating.big-stars {
+    font-size: 2rem;
+    margin-right: 15px;
+}
+
+.add-review-container {
+    background-color: var(--color-card-bg);
+    padding: 25px;
+    border-radius: var(--border-radius-main);
+    margin-top: 30px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px var(--dark-shadow);
+}
+
+.add-review-container h3 {
+    color: var(--color-primary);
+    margin-bottom: 20px;
+}
+
+.review-form textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-small);
+    background-color: var(--bg-dark-body);
+    /* Fondo oscuro */
+    color: var(--color-text-light);
+    resize: vertical;
+    font-family: 'Poppins', sans-serif;
+    /* Aseguramos la fuente */
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-form textarea:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 10px var(--orange-glow);
+}
+
+.review-form button {
+    width: 100%;
+}
+
+/* Sistema de estrellas interactivas */
+.star-input {
+    font-size: 2.2rem;
+    color: #444;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+.star-input i {
+    cursor: pointer;
+    transition: color 0.2s, transform 0.2s ease;
+}
+
+.star-input i:hover {
+    transform: scale(1.1);
+    /* Efecto "pop" */
+}
+
+/* Lógica de hover simplificada */
+.star-input:hover i {
+    color: var(--color-hover);
+}
+
+.star-input i:hover~i {
+    color: #444;
+}
+
+.star-input i.fas {
+    color: var(--color-primary);
+}
+
+
+/** --- 9. Sección de Requisitos del Sistema --- **/
+.requirements-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.req-column {
+    background-color: var(--color-card-bg);
+    padding: 25px;
+    border-radius: var(--border-radius-main);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px var(--dark-shadow);
+}
+
+.req-column h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.req-item-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.req-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    background-color: var(--bg-dark-body);
+    /* Fondo más oscuro */
+    border-radius: var(--border-radius-small);
+    border: 1px solid #222;
+    /* Borde interno muy sutil */
+}
+
+.req-item i {
+    color: var(--color-primary);
+    margin-right: 15px;
+    font-size: 1.2rem;
+    width: 20px;
+    text-align: center;
+}
+
+.req-item strong {
+    font-weight: 600;
+    min-width: 90px;
+    color: var(--color-text-secondary);
+}
+
+.language-info {
+    text-align: center;
+    font-size: 1.1rem;
+    padding: 15px;
+    background-color: var(--color-card-bg);
+    /* Consistente */
+    border-radius: var(--border-radius-small);
+    border-left: 5px solid var(--color-primary);
+}
+
+
+/** --- 10. Pie de Página (Footer) --- **/
+.footer {
+    background-color: var(--color-card-bg);
+    /* Mantenemos consistencia con navbar */
+    color: var(--color-text-secondary);
+    padding: 40px 40px 15px;
+    border-top: 5px solid var(--color-primary);
+    margin-top: 40px;
+    /* Espacio antes del footer */
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-section h2,
+.footer-section h3 {
+    color: var(--color-text-light);
+    /* Títulos en blanco */
+    margin-bottom: 15px;
+}
+
+.footer-section a {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+}
+
+.footer-section a:hover {
+    color: var(--color-hover);
+}
+
+.footer-section.social a {
+    display: inline-block;
+    font-size: 1.5rem;
+    margin-right: 15px;
+    color: var(--color-text-secondary);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-section.social a:hover {
+    color: var(--color-primary);
+    transform: translateY(-3px);
+    /* Efecto de levantar */
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+}
+
+
+/** --- 11. Media Queries (Responsive Design - CONTENIDO) --- **/
+
+/* Media para Carrusel (Se queda aquí) */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+
+    .carousel-caption h1 {
+        font-size: 1.8rem;
+        padding: 10px 15px;
+    }
+
+    .carousel-control {
+        padding: 10px 7px;
+        font-size: 1.5rem;
+    }
+}
+
+/* Pantallas pequeñas (móviles) */
+@media (max-width: 768px) {
+    .game-page-container {
         padding: 20px;
     }
 
-    .game-summary {
-        width: 100%;
-        max-width: none;
+    .game-title-overlay h1 {
+        font-size: 2rem;
     }
 
-    .review-summary {
-        flex-direction: column;
-        gap: 30px;
-        padding: 20px;
-    }
-
-    .score-box {
-        width: 100%;
-        border-right: none;
-        padding-right: 0;
-        border-bottom: 2px dashed #333;
-        padding-bottom: 20px;
-    }
-
-    .rating-breakdown {
-        width: 100%;
-    }
-
-    .req-columns {
+    .game-summary-actions {
         flex-direction: column;
         gap: 20px;
     }
-}
 
-/* Adaptación para pantallas pequeñas */
-@media (max-width: 600px) {
-    .rating-stars {
+    .game-actions {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .rating-summary {
         flex-direction: column;
         align-items: flex-start;
         gap: 10px;
     }
 
-    .form-actions {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
+    .requirements-grid {
+        grid-template-columns: 1fr;
     }
 
-    .btn-submit-review {
-        width: 100%;
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-section {
+        min-width: 100%;
+    }
+
+    .footer-section a {
+        display: inline-block;
+        margin: 0 10px;
+    }
+}
+
+/* Pantallas medianas (tabletas) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .game-page-container {
+        padding: 30px;
+    }
+
+    .game-title-overlay h1 {
+        font-size: 2.5rem;
+    }
+
+    /* El diseño de 2 columnas en requisitos se mantiene bien */
+}
+
+
+/* =========================================================
+=== ❗ Media Queries INTOCABLES (NAVBAR/SIDEBAR) ❗ ===
+=========================================================
+*/
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        display: none;
+        /* Oculta enlaces de navegación en móvil */
+    }
+
+    .menu-toggle {
+        display: block;
+        /* Muestra el icono de hamburguesa */
+    }
+
+    .sidebar {
+        display: block;
+        /* Muestra el sidebar, se activa con JS */
+        width: 70%;
+        top: 55px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .navbar {
+        padding: 15px 30px;
+    }
+
+    /* Ocultar el menú hamburguesa y mostrar los enlaces */
+    .menu-toggle {
+        display: none;
+    }
+
+    /* Asegurar que el sidebar esté oculto por defecto */
+    .sidebar {
+        display: none;
     }
 }
