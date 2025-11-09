@@ -1,0 +1,41 @@
+:root {
+  --color-primario: #ffaa2a;
+  --color-secundario: #000000;
+  --color-blanco: #ffffff;
+
+  /* Paleta Original (Usada por Navbar/Sidebar) */
+  --color-primary: #ff6600;
+  --color-background: #1a1a1a;
+  --color-text-light: #ffffff;
+  --color-card-bg: #282828;
+  --color-hover: #ff8533;
+  --bg-dark-body: #121212;
+
+  --color-text-secondary: #aaaaaa;
+  --border-color: #333333;
+  --orange-glow: rgba(255, 102, 0, 0.3);
+  --dark-shadow: rgba(0, 0, 0, 0.4);
+  --border-radius-main: 12px;
+  --border-radius-small: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f4f4;
+}
+
+a {
+  color: var(--color-text-light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}

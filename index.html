@@ -4,45 +4,52 @@
 <head>
     <meta charset="UTF-8">
     <title>GamerTracker</title>
+    <link rel="stylesheet" href="app.css">
     <link rel="stylesheet" href="styles.css">
-    
+
 
     <link
         href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:ital,wght@0,402;1,402&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 
 
 </head>
 
 <body>
-    <div class="main">
 
-        <div class="navbar__link">
-
-            <nav class="navbar">
-                <button id="toggleSidebar">&#9776;</button>
-                <span>Libreria de Reseñas</span>
-            </nav>
-
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <button class="menu-toggle" id="menu-toggle-btn">
+            <i class="fas fa-bars"></i> 
+        </button>
+        <div class="logo">
+            <a href="#">
+                <span>Game</span><span class="orange">Lore</span>
+            </a>
         </div>
+        <nav class="nav-links">
+            <a href="#">Inicio</a>
+            <a href="#">Catálogo</a>
+            <a href="#" id="favoritos-btn">
+                <i class="fas fa-heart"></i> Favoritos
+                <span id="fav-count" class="fav-count">0</span>
+            </a>
+            <a href="#">Soporte</a>
+        </nav>
+    </header>
 
-        <div class="sidebar__link">
-
-            <aside id="sidebar" class="sidebar">
-
-                <ul>
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#juegos">Juegos</a></li>
-                    <li><a href="#reseñas">Reseñas</a></li>
-                </ul>
-            </aside>
-
-        </div>
-
-
-    </div>
-
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <h2>Menu</h2>
+        <a href="#"><i class="fas fa-meteor"></i> Acción</a>
+        <a href="#" class="active"><i class="fas fa-scroll"></i> RPG</a>
+        <a href="#"><i class="fas fa-chess-knight"></i> Estrategia</a>
+        <a href="#"><i class="fas fa-ghost"></i> Terror</a>
+        <a href="#"><i class="fas fa-futbol"></i> Deportes</a>
+        <a href="#"><i class="fas fa-globe"></i> MMO</a>
+    </aside>
 
     <div class="banner">
         <section class="banner">
@@ -59,41 +66,50 @@
         </section>
     </div>
 
-    <!-- ===== CARRUSEL ===== -->
-
+    <!-- CARRUSEL -->
     <section class="seccion-carrusel">
-        <button class="carrusel-btn left">&#8592;</button>
         <div class="carrusel">
-            <img src="imgcards/Fornite.png" alt="">
-            <img src="imgcards/Rocket league.jpeg" alt="">
-            <img src="imgcards/Minecraft 2.jpg" alt="">
-            <img src="imgcards/Valorant.jpg" alt="">
-            <img src="imgcards/Subnautica.avif" alt="">
-            <img src="imgcards/CSGO.jpg" alt="">
-            <img src="imgcards/WOW.jpg" alt="">
-            <img src="imgcards/Battlefield 6.png" alt="">
-            <img src="imgcards/RUST.webp" alt="">
+            <div>
+                <img src="imgcards/Fornite.png" alt="Fornite">
+            </div>
+            <img src="imgcards/Rocket league.jpeg" alt="Rocket league">
+            <img src="imgcards/Minecraft 2.jpg" alt="Minecraft 2">
+            <img src="imgcards/Valorant.jpg" alt="Valorant">
+            <img src="imgcards/Subnautica.avif" alt="Subnautica">
+            <img src="imgcards/CSGO.jpg" alt="CSGO">
+            <img src="imgcards/WOW.jpg" alt="WOW">
+            <img src="imgcards/Battlefield 6.png" alt="Battlefield 6">
+            <img src="imgcards/RUST.webp" alt="RUST">
         </div>
-        <button class="carrusel-btn right">&#8594;</button>
     </section>
-    </div>
 
     <!-- ===== FIN SECCION CARRUSEL ===== -->
 
-   <!-- ===== CONTENIDO ===== -->
+
+    <!-- ===== CONTENIDO ===== -->
 
     <div class="contenido">
 
-        <div class="titulo__tendencia">
-            <section class="tendencia">
-                <h2 class="titulo_tendencia">Store Game</h2>
-            </section>
-        </div>
+        <section class="logo-container-top">
+
+            <div class="logo-header">
+                <div class="logo-container">
+
+                    <div class="logo-search">
+                        <a href="#" class="logo">Game<span class="accent">Lore</span></a>
+                    </div>
+
+                </div>
+        </section>
+
+
+
+
 
         <div class="juegos-grid">
 
 
-            <article class="game-card">
+            <article class="game-card" data-genre="fps">
                 <div class="card-media">
                     <img src="imgcards/Battlefield 6.png" alt="Battlefield 6">
                 </div>
@@ -111,7 +127,7 @@
                 </div>
             </article>
 
-            <article class="game-card">
+            <article class="game-card" data-genre="aventura">
                 <div class="card-media">
                     <img src="imgcards/Fornite.png" alt="Fornite">
                 </div>
@@ -129,7 +145,8 @@
                 </div>
             </article>
 
-            <article class="game-card">
+            <article class="game-card" data-genre="aventura">
+
                 <div class="card-media">
                     <img src="imgcards/Minecraft 2.jpg" alt="Minecraft">
                 </div>
@@ -229,6 +246,24 @@
                         <span class="heart"><i class="fa-regular fa-heart"></i></span>
                     </div>
                     <h3 class="card-title">Apex legends</h3>
+                    <div class="card-meta">
+                        <span class="price">0000</span>
+                        <span class="rating">⭐ 4.2</span>
+                    </div>
+                    <div class="genre-pill">Multijugador/BattleRoyale</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/Valorant.jpg" alt="Fornite">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Valorant</h3>
                     <div class="card-meta">
                         <span class="price">0000</span>
                         <span class="rating">⭐ 4.2</span>
@@ -527,6 +562,24 @@
 
             <article class="game-card">
                 <div class="card-media">
+                    <img src="imgcards/Genshin impact.avif" alt="Fornite">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Genshin Impact</h3>
+                    <div class="card-meta">
+                        <span class="price">0000</span>
+                        <span class="rating">⭐ 4.2</span>
+                    </div>
+                    <div class="genre-pill">Multijugador/accion</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
                     <img src="imgcards/Village Resident Evil.jpg" alt="Fornite">
                 </div>
                 <div class="card-overlay">
@@ -633,21 +686,249 @@
                 </div>
             </article>
 
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/GTA 5.jpg" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Grand Theft Auto V</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/RDR II.avif" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Red Dead Redemption II</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/GOD OF WAR RAGNAROL.jpg" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">God of War Ragnarok</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/Gears of war Reloaded.jpg" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Gears of War Reloaded</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/Skate..jpg" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Skate 4</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/EA SPORTS FC™ 25.jpg" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">EA SPORTS FC™ 25</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/Halo master chief collection.jpg" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Halo Master Chief Collection</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/Call of duty Warzone.avif" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Call of Duty Warzone</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/Peak.jpg" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Peak</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/CSGO.jpg" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Counter Strike</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/DGX 2.jpg" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Dragon ball Xenoverse 2</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="card-media">
+                    <img src="imgcards/Halo infinite.jpg" alt="Minecraft">
+                </div>
+                <div class="card-overlay">
+                    <div class="overlay-top">
+                        <span class="platform"><i class="fa-brands fa-windows"></i></span>
+                        <span class="heart"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <h3 class="card-title">Halo infinite</h3>
+                    <div class="card-meta">
+                        <span class="price">12.565,05 COP</span>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="genre-pill">Sandbox / Aventura</div>
+                </div>
+            </article>
+
 
         </div>
-        <div class="more_controls">
-            <button id="toggleMoreGames" type="button">Ver mas</button>
-        </div>
+
+
+    </div>
+    <div class="more_controls">
+        <button id="toggleMoreGames" type="button">Ver mas</button>
+    </div>
     </div>
 
     <!-- =====FIN CONTENIDO ===== -->
 
-    
+    <div class="section_favs">
+
+        <section id="favoritos-section" class="favoritos-section">
+            <section class="text_favs">
+            <h2>Favoritos</h2>
+            </section>
+            <div id="favoritos-container" class="juegos-grid favoritos-grid"></div>
+        </section>
+        
+    </div>
 
 
     <div class="Generos">
         <section class="generos">
-            <h2>Géneros</h2>
+            <h2>Géneros en Tendencia</h2>
             <div class="contenedor-generos">
                 <div class="genero-card">
                     <i class="fa-solid fa-person-running"></i>
@@ -695,6 +976,9 @@
     </div>
 
 
+
+
+    <!-- ⚓ Footer -->
 
 
 
