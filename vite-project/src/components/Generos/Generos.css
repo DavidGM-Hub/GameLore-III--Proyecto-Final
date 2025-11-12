@@ -1,0 +1,53 @@
+/* ===== SECCIÓN DE GÉNEROS ===== */
+.generos {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.generos h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: var(--color-blanco);
+}
+
+.contenedor-generos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.genero-card {
+  background-color: #ff9100;
+  border-radius: 10px;
+  width: 150px;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.genero-card i {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.genero-card h3 {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+.genero-card p {
+  font-size: 0.9rem;
+  color: var(--color-blanco);
+}
+
+.genero-card:hover {
+  transform: translateY(-5px);
+  background-color: var(--color-secundario);
+}

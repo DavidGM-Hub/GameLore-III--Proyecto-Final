@@ -1,0 +1,67 @@
+.orange {
+    color: var(--color-primary);
+}
+
+:root {
+    /* Paleta Original (Usada por Navbar/Sidebar) */
+    --color-primary: #ff6600;
+    --color-background: #1a1a1a;
+    --color-text-light: #ffffff;
+    --color-card-bg: #282828;
+    --color-hover: #ff8533;
+
+
+    --bg-dark-body: #121212;
+    /* Un negro más profundo para el fondo */
+    --color-text-secondary: #aaaaaa;
+    /* Texto grisáceo para descripciones */
+    --border-color: #333333;
+    /* Borde sutil para contenedores */
+    --orange-glow: rgba(255, 102, 0, 0.3);
+    /* Brillo Naranja */
+    --dark-shadow: rgba(0, 0, 0, 0.4);
+    /* Sombra de profundidad */
+    --border-radius-main: 12px;
+    /* Bordes redondeados grandes */
+    --border-radius-small: 8px;
+    /* Bordes redondeados pequeños */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+html,
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark-body);
+   
+    color: var(--color-text-light);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--color-hover);
+   
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 700;
+  
+    text-shadow: 1px 1px 3px var(--dark-shadow);
+}

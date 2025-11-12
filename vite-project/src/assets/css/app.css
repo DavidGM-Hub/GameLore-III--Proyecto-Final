@@ -1,0 +1,76 @@
+:root {
+  --color-primario: #ffaa2a;
+  --color-secundario: #000000;
+  --color-blanco: #ffffff;
+
+  /* Paleta Original (Usada por Navbar/Sidebar) */
+  --color-primary: #ff6600;
+  --color-background: #1a1a1a;
+  --color-text-light: #ffffff;
+  --color-card-bg: #282828;
+  --color-hover: #ff8533;
+  --bg-dark-body: #121212;
+
+  --color-text-secondary: #aaaaaa;
+  --border-color: #333333;
+  --orange-glow: rgba(255, 102, 0, 0.3);
+  --dark-shadow: rgba(0, 0, 0, 0.4);
+  --border-radius-main: 12px;
+  --border-radius-small: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f4f4;
+}
+
+a {
+  color: var(--color-text-light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.orange {
+  color: var(--color-primary);
+}
+
+.logo-header {
+  background: var(--color-secundario);
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.logo-container {
+  height: 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.logo .accent {
+  color: var(--color-primario);
+}

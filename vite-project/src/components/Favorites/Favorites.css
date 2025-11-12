@@ -1,0 +1,61 @@
+/* ===== FAVORITOS ===== */
+
+.favoritos-section {
+  padding: 20px 40px;
+  background-color: var(--color-blanco);
+  min-height: 500px;
+}
+
+.favoritos-section h2 {
+  color: var(--color-secundario);
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 3px solid var(--color-primario);
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.favoritos-section .empty-message {
+  color: var(--color-secundario);
+  font-size: 1.5rem;
+  margin-top: 50px;
+}
+
+.favoritos-grid {
+  padding: 0;
+  background-color: transparent;
+}
+
+.heart i.fa-solid {
+  color: var(--color-primary);
+}
+
+.fav-count {
+  background: #ffa94d;
+  color: #000;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  padding: 2px 6px;
+  margin-left: 6px;
+  font-weight: bold;
+}
+
+.heart.fav {
+  color: #ffa94d !important;
+  animation: pop 0.3s ease;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.4);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}

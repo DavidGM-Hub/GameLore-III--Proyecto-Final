@@ -1,0 +1,77 @@
+/* ===== CARRUSEL ===== */
+.seccion-carrusel {
+  width: 100%;
+  background: var(--color-primario);
+  overflow: auto;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+}
+
+.carrusel {
+  display: flex;
+  gap: 30px;
+  width: 100%;
+  overflow-x: hidden;
+  /* scroll-behavior: smooth; */
+}
+
+.carrusel img {
+  width: 260px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 30px;
+  box-shadow: 0 10px 16px rgba(0, 0, 0, 0.18);
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+.carrusel-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: #8f54a7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carrusel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--color-blanco);
+  border: none;
+  border-radius: 50%;
+  font-size: 2rem;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  z-index: 2;
+  opacity: 0.7;
+}
+
+.carrusel-btn {
+  display: none;
+}
+
+.carrusel-btn.left {
+  left: 10px;
+}
+
+.carrusel-btn.right {
+  right: 10px;
+}
+
+.carrusel {
+  scrollbar-width: none;
+}
+
+.carrusel::-webkit-scrollbar {
+  display: none;
+}
+
+.carrusel img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}

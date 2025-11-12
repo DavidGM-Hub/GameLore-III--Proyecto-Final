@@ -20,6 +20,19 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 });
 
+
+/** Animacion del Banner*/
+const slides = document.querySelectorAll('.banner-slide') || [];
+let index = 0;
+if (slides.length) {
+  setInterval(() => {
+    slides[index].classList.remove('active');
+    index = (index + 1) % slides.length;
+    slides[index].classList.add('active');
+  }, 6000);
+}
+
+
 /** Animacion del Carrusel*/
 setInterval(() => {
   const carrusel = document.querySelector('.carrusel');
@@ -35,16 +48,7 @@ setInterval(() => {
   }
 }, 2000);
 
-/** Animacion del Banner*/
-const slides = document.querySelectorAll('.banner-slide') || [];
-let index = 0;
-if (slides.length) {
-  setInterval(() => {
-    slides[index].classList.remove('active');
-    index = (index + 1) % slides.length;
-    slides[index].classList.add('active');
-  }, 6000);
-}
+
 
 /** Un solo DOMContentLoaded: Mostrar más, carga dinámica y filtros */
 document.addEventListener('DOMContentLoaded', () => {

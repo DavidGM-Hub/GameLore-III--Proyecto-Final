@@ -1,12 +1,14 @@
-function app() {
+import { Routes, Route, Link } from "react-router-dom";
+import Home from "./pages/Home";
+import Detail from "./pages/Detail/Detail";
+
+function App() {
   return (
-    <div>
-      <head>NIGGA</head>
-
-      <footer>nigga</footer>
-
-    </div>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/detail/:id" element={<Detail />} />
+    </Routes>
   );
 }
 
-export default app;
+export default App;
