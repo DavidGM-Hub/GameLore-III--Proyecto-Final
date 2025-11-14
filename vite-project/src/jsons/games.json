@@ -1,0 +1,354 @@
+[
+  {
+    "id": 1,
+    "title": "Battlefield 6",
+    "price": "67.914,33 COP",
+    "raking": "4.5",
+    "pillDescription": "Táctico / FPS",
+    "img": "/imgcards/Battlefield 6.png"
+  },
+  {
+    "id": 2,
+    "title": "Fornite",
+    "price": "Gratis",
+    "raking": "4.2",
+    "pillDescription": "Battle Royale",
+    "img": "/imgcards/Fornite.png"
+  },
+  {
+    "id": 3,
+    "title": "Minecraft",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/Minecraft.avif"
+  },
+  {
+    "id": 4,
+    "title": "World of Warcraft",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "MMORPG/Aventura",
+    "img": "/imgcards/WOW.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Rocket league",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Accion/Deporte",
+    "img": "/imgcards/Rocket league.jpeg"
+  },
+  {
+    "id": 6,
+    "title": "RUST",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Accion/Deporte",
+    "img": "/imgcards/RUST.webp"
+  },
+  {
+    "id": 7,
+    "title": "Among Us",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/2D",
+    "img": "/imgcards/AmongUsTV.webp"
+  },
+  {
+    "id": 8,
+    "title": "Apex legends",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/BattleRoyale",
+    "img": "imgcards/Apex Legends.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Valorant",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/BattleRoyale",
+    "img": "imgcards/Valorant.jpg"
+  },
+  {
+    "id": 10,
+    "title": "MegaBonk",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Roguelike/Accion",
+    "img": "imgcards/MegaBonk.jpg"
+  },
+  {
+    "id": 11,
+    "title": "PICO PARK",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/Cooperativo",
+    "img": "imgcards/PICO PARK.avif"
+  },
+  {
+    "id": 12,
+    "title": "Resident Evil 5",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/Cooperativo",
+    "img": "imgcards/Resident evil 5.avif"
+  },
+  {
+    "id": 13,
+    "title": "Schedule",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Simulacion/Crimen",
+    "img": "imgcards/Schedule.jpeg"
+  },
+  {
+    "id": 14,
+    "title": "Dragon Ball Xenoverse",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Anime/Lucha",
+    "img": "imgcards/DBZXenoverse 1.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Call of Duty Black Ops 7",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/Accion",
+    "img": "imgcards/Call of Duty Black Ops 7.jpg"
+  },
+  {
+    "id": 16,
+    "title": "Project Zomboid",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Supervivencia/Terror",
+    "img": "imgcards/Project zomboid.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Rainbow Six Siege X",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "FPS/Tactico",
+    "img": "imgcards/Rainbow Six.avif"
+  },
+  {
+    "id": 18,
+    "title": "Doom Eternal",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "FPS/Tactico",
+    "img": "imgcards/Doom eternal.jpg"
+  },
+  {
+    "id": 19,
+    "title": "Asseto Corsa",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Carreras",
+    "img": "imgcards/Asseto Corsa.avif"
+  },
+  {
+    "id": 20,
+    "title": "Call of Duty Black ops 3",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Black ops 3.jpeg"
+  },
+  {
+    "id": 21,
+    "title": "R.E.P.O",
+    "price": "20.000 COP",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Repo.jpg"
+  },
+  {
+    "id": 22,
+    "title": "Left 4 Dead",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/left4.avif"
+  },
+  {
+    "id": 23,
+    "title": "Terraria",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Terraria.jpg"
+  },
+  {
+    "id": 24,
+    "title": "Hollow Knight: Silksong",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Silksong.jpg"
+  },
+  {
+    "id": 25,
+    "title": "Stardew Valley",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Stardew Valley.jpg"
+  },
+  {
+    "id": 26,
+    "title": "Genshin Impact",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Genshin impact.avif"
+  },
+  {
+    "id": 27,
+    "title": "Resident Evil Village",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Village Resident Evil.jpg"
+  },
+  {
+    "id": 28,
+    "title": "South Park: Retaguardia en peligro",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/South park Game.webp"
+  },
+  {
+    "id": 29,
+    "title": "Borderland 4",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Borderland 4.avif"
+  },
+  {
+    "id": 30,
+    "title": "Resident evil: 4 Remake",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Resident 4 Remake.webp"
+  },
+  {
+    "id": 31,
+    "title": "Mortal Kombat 1",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Mortal Kombat 1.jpeg"
+  },
+  {
+    "id": 32,
+    "title": "Garry's Mod",
+    "price": "0000",
+    "raking": "4.2",
+    "pillDescription": "Multijugador/accion",
+    "img": "imgcards/Garrys mod.jpg"
+  },
+  {
+    "id": 33,
+    "title": "Grand Theft Auto V",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/GTA 5.jpg"
+  },
+  {
+    "id": 34,
+    "title": "Red Dead Redemption II",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/RDR II.avif"
+  },
+  {
+    "id": 35,
+    "title": "God of War Ragnarok",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/GOD OF WAR RAGNAROL.jpg"
+  },
+  {
+    "id": 36,
+    "title": "Gears of War Reloaded",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/Gears of war Reloaded.jpg"
+  },
+  {
+    "id": 37,
+    "title": "Skate 4",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/Skate.jpg"
+  },
+  {
+    "id": 38,
+    "title": "EA SPORTS FC™ 25",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/EA SPORTS FC™ 25.jpg"
+  },
+  {
+    "id": 39,
+    "title": "Halo Master Chief Collection",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/Halo master chief collection.jpg"
+  },
+  {
+    "id": 40,
+    "title": "Call of Duty Warzone",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/Call of duty Warzone.avif"
+  },
+  {
+    "id": 41,
+    "title": "Peak",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/Peak.jpg"
+  },
+  {
+    "id": 42,
+    "title": "Counter Strike",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/CSGO.jpg"
+  },
+  {
+    "id": 43,
+    "title": "Dragon ball Xenoverse 2",
+    "price": "12.565,05 COP",
+    "raking": "4.8",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/DGX 2.jpg"
+  },
+  {
+    "id": 44,
+    "title": "Halo infinite",
+    "price": "12.565,05 COP",
+    "raking": "4.5",
+    "pillDescription": "Sandbox / Aventura",
+    "img": "/imgcards/Halo infinite.jpg"
+  }
+]
