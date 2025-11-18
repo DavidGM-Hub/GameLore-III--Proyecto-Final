@@ -1,30 +1,20 @@
 import React, { useState, useEffect } from "react";
 import "./Detail.css";
 import { useParams } from "react-router-dom";
+import gamesData from "../../jsons/games.json";
 
 const Detail = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [rating, setRating] = useState(0);
   const [hoverRating, setHoverRating] = useState(0);
+  const [game, setGame] = useState(null);
 
   const { id } = useParams();
 
-  console.log("id :>> ", id);
-
-  const slides = [
-    {
-      img: "/imgcards/Call of Duty Black Ops 7.jpg",
-      alt: "Call Of Duty Black Ops 7 Slide 1",
-    },
-    {
-      img: "/imgcards/Black Ops 7/Blacp ops 7.webp",
-      alt: "Call Of Duty Black Ops 7 Slide 2",
-    },
-    {
-      img: "/imgcards/Black Ops 7/Robots.webp",
-      alt: "Call Of Duty Black Ops 7 Slide 3",
-    },
-  ];
+  useEffect(() => {
+    const foundGame = gamesData.find(game => game.id === parseInt(id));
+    setGame(foundGame);
+  }, [id]);
 
   const reviews = [
     {
@@ -44,14 +34,18 @@ const Detail = () => {
     },
   ];
 
+  
+
   const renderDots = () => {
+    if (!game) return null;
+    
     return (
       <div className="carousel-dots">
-        {slides.map((_, index) => (
+        {game.carouselImages.map((_, index) => (
           <span
             key={index}
             className={`dot ${index === currentSlide ? "active" : ""}`}
-            onClick={() => handleDotClick(index)} // Agregamos el handler del click
+            onClick={() => handleDotClick(index)}
           ></span>
         ))}
       </div>
@@ -59,19 +53,20 @@ const Detail = () => {
   };
 
   const nextSlide = () => {
-    // Avanza al siguiente slide, y si es el último, vuelve al inicio (0)
-    setCurrentSlide((prevSlide) => (prevSlide + 1) % slides.length);
+    if (!game) return;
+    setCurrentSlide((prevSlide) => (prevSlide + 1) % game.carouselImages.length);
   };
 
   const handleDotClick = (index) => {
-    // Permite al usuario saltar directamente a un slide
     setCurrentSlide(index);
   };
 
   useEffect(() => {
+    if (!game) return;
+    
     const interval = setInterval(nextSlide, 4500);
     return () => clearInterval(interval);
-  }, [slides.length]);
+  }, [game]);
 
   const handleStarClick = (value) => {
     setRating(value);
@@ -82,6 +77,16 @@ const Detail = () => {
     e.preventDefault();
     console.log("Reseña enviada con calificación:", rating);
   };
+
+  // Si no se encuentra el juego, mostrar mensaje
+  if (!game) {
+    return (
+      <div className="game-not-found">
+        <h2>Juego no encontrado</h2>
+        <p>El juego que buscas no existe en nuestro catálogo.</p>
+      </div>
+    );
+  }
 
   return (
     <>
@@ -140,16 +145,16 @@ const Detail = () => {
             {/* Carrusel */}
             <div className="carousel-container">
               <div className="carousel-slides">
-                {slides.map((slide, index) => (
+                {game.carouselImages.map((slide, index) => (
                   <div
                     key={index}
                     className={`carousel-item ${
                       index === currentSlide ? "active" : ""
                     }`}
                   >
-                    <img src={slide.img} alt={slide.alt} />
+                    <img src={slide} alt={`${game.title} Slide ${index + 1}`} />
                     <div className="carousel-caption">
-                      <h1>Call Of Duty Black Ops 7</h1>
+                      <h1>{game.title}</h1>
                     </div>
                   </div>
                 ))}
@@ -161,22 +166,13 @@ const Detail = () => {
             <div className="game-summary-actions">
               <div className="game-description">
                 <p className="game-description_p">
-                  Call of Duty: Black Ops 7 se centra en el año 2035, donde el
-                  mundo está al borde del caos tras los eventos de Black Ops II
-                  y Black Ops 6. El regreso de Raúl Menéndez como líder de
-                  Cordis Die, utilizando el miedo como arma, fuerza a David
-                  Mason ("Section") y a su equipo del JSOC a investigar en la
-                  ciudad de Avalon. Allí descubren un arma capaz de transformar
-                  el terror en una herramienta de guerra que podría
-                  desestabilizar el orden mundial y poner fin a la guerra.
-                  Cuenta con un modo multijugador online y un modo de juego
-                  Zombies.
+                  {game.synopsis}
                 </p>
               </div>
 
               <div className="game-actions">
                 <span className="price-tag">
-                  COL$ 339.900 <i className="fas fa-tag"></i>
+                  {game.price} <i className="fas fa-tag"></i>
                 </span>
                 <button className="btn-primary">
                   <i className="fas fa-download"></i> Descargar Ahora
@@ -185,9 +181,11 @@ const Detail = () => {
                   <i className="fas fa-heart"></i> Añadir a Favoritos
                 </button>
                 <a
-                  href="https://www.youtube.com/watch?v=aC9woIhDHpk"
+                  href={game.trailerUrl}
                   className="btn-secondary"
                   role="button"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   <i className="fas fa-video"></i> Ver Tráiler
                 </a>
@@ -204,23 +202,32 @@ const Detail = () => {
 
           <div className="rating-summary">
             <div className="score-box">
-              <span className="numeric-rating">4.3</span> / 5
+              <span className="numeric-rating">{game.rating}</span> / 5
             </div>
             <div className="star-rating big-stars">
-              <i className="fas fa-star filled"></i>
-              <i className="fas fa-star filled"></i>
-              <i className="fas fa-star filled"></i>
-              <i className="fas fa-star filled"></i>
-              <i className="fas fa-star-half-alt filled"></i>
+              {[...Array(5)].map((_, i) => {
+                const ratingValue = parseFloat(game.rating);
+                const isFilled = i < Math.floor(ratingValue);
+                const isHalf = i === Math.floor(ratingValue) && ratingValue % 1 >= 0.5;
+                
+                return (
+                  <i
+                    key={i}
+                    className={`${
+                      isHalf ? "fas fa-star-half-alt" : 
+                      isFilled ? "fas fa-star" : "far fa-star"
+                    } filled`}
+                  ></i>
+                );
+              })}
             </div>
             <p>Basado en miles de valoraciones en el ecosistema GameLore.</p>
           </div>
 
           <div className="game-tags">
-            <div className="tag-item">Acción</div>
-            <div className="tag-item">Shooter</div>
-            <div className="tag-item">Multijugador</div>
-            <div className="tag-item">Zombies</div>
+            {game.tags.map((tag, index) => (
+              <div key={index} className="tag-item">{tag}</div>
+            ))}
           </div>
 
           <div className="add-review-container">
@@ -244,7 +251,7 @@ const Detail = () => {
                 })}
               </div>
               <textarea
-                placeholder="¿Qué te pareció Call of Duty Black Ops 7? Sé detallado (máx. 500 caracteres)..."
+                placeholder={`¿Qué te pareció ${game.title}? Sé detallado (máx. 500 caracteres)...`}
                 maxLength="500"
               ></textarea>
               <button type="submit" className="btn-primary">

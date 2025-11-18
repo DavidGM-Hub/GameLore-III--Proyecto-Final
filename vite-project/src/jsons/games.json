@@ -3,352 +3,1104 @@
     "id": 1,
     "title": "Battlefield 6",
     "price": "67.914,33 COP",
-    "raking": "4.5",
+    "rating": "4.5",
     "pillDescription": "Táctico / FPS",
-    "img": "/imgcards/Battlefield 6.png"
+    "img": "/imgcards/Battlefield 6.png",
+    "synopsis":
+     "Battlefield 6 lleva la guerra total a una escala sin precedentes con mapas masivos, 128 jugadores y destrucción dinámica en entornos futuristas. Un juego de acción y estrategia que te llevará a la guerra total. Battlefield 6 se sitúa en 2027-2028, donde una OTAN debilitada enfrenta a la compañía militar privada Pax Armata, que busca reestructurar el poder global, mientras el jugador encarna a Dagger 13, un escuadrón de élite de Marines estadounidenses que luchan contra ellos en una campaña que sirve de tutorial para el caótico multijugador con destrucción de escenarios, clases de soldados y vehículos, y modos a gran escala ",
+    "carouselImages": [
+      "/imgcards/Battlefield 6.png",
+      "/imgcards/Battlefield 6 Slide 1.jpg",
+      "/imgcards/Battlefield 6 Slide 2.webp",
+      "/imgcards/Battlefield 6 Slide 3.jpg"
+    ],
+    "tags": [
+      "FPS",
+      "Táctico",
+      "Multijugador",
+      "Guerra"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=GI9kwM_d_78&t=1s"
   },
   {
     "id": 2,
     "title": "Fornite",
     "price": "Gratis",
-    "raking": "4.2",
+    "rating": "4.2",
     "pillDescription": "Battle Royale",
-    "img": "/imgcards/Fornite.png"
+    "img": "/imgcards/Fornite.png",
+    "synopsis": "Fortnite es un videojuego del año 2017 desarrollado por la empresa Epic Games lanzado como diferentes paquetes de software, que presentan seis modos de juego diferentes, pero que comparten el mismo motor de juego y mecánicas. Fue anunciado en los premios Spike Video Game Awards en 2011. Fortnite es un videojuego multijugador en línea que se basa en la supervivencia y la acción, donde 100 jugadores compiten para ser el último en pie en un mapa. Aparte del modo principal Battle Royale, el juego incluye otras experiencias como Cero Construcción, donde no se pueden construir estructuras, y un modo cooperativo llamado Salvar el mundo",
+    "carouselImages": [
+      "/imgcards/Fornite.png",
+      "/imgcards/Fornite Slide 1.jpg",
+      "/imgcards/Fornite Slide 2.jpg",
+      "/imgcards/Fornite Slide 3.jpg"
+    ],
+    "tags": [
+      "Battle Royale",
+      "Multijugador",
+      "Gratis"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=xOIq6rBsh-c"
   },
   {
     "id": 3,
     "title": "Minecraft",
     "price": "12.565,05 COP",
-    "raking": "4.8",
+    "rating": "4.8",
     "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/Minecraft.avif"
+    "img": "/imgcards/Minecraft 2.jpg",
+    "synopsis": "Minecraft es un videojuego de mundo abierto tipo Sandbox donde los jugadores exploran, extraen recursos y construyen estructuras en un mundo tridimensional generado proceduralmente, hecho de bloques, con libertad total para crear lo que imaginen, desde simples refugios hasta complejas máquinas. Tiene modos como Supervivencia, donde luchas contra monstruos como zombis y esqueletos, y Creativo, con recursos ilimitados y la capacidad de volar para construir libremente. Minecraft es un juego de construcción y exploración.",
+    "carouselImages": [
+      "/imgcards/Minecraft Slide 0.png",
+      "/imgcards/Minecraft Slide 1.jpg",
+      "/imgcards/Minecraft Slide 2.jpg",
+      "/imgcards/Minecraft Slide 3.png"
+    ],
+    "tags": [
+      "Sandbox",
+      "Aventura",
+      "Creativo"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=jLuJbSjo7NA"
   },
   {
     "id": 4,
     "title": "World of Warcraft",
-    "price": "0000",
-    "raking": "4.2",
+    "price": "45.000 COP",
+    "rating": "4.2",
     "pillDescription": "MMORPG/Aventura",
-    "img": "/imgcards/WOW.jpg"
+    "img": "/imgcards/WOW.jpg",
+    "synopsis": "World of Warcraft (WoW) es un MMORPG (juego de rol multijugador masivo en línea) donde jugadores crean personajes y exploran el vasto mundo de Azeroth, completando misiones, luchando contra monstruos y otros jugadores, y formando grupos para superar desafíos épicos, todo ello en un universo de fantasía lleno de lore complejo, facciones (Horda y Alianza) y eventos cósmicos que definen su narrativa continua. La sinopsis general se centra en la eterna lucha entre facciones y el enfrentamiento contra amenazas poderosas que amenazan el equilibrio del mundo, desde invasiones demoníacas hasta males cósmicos",
+    "carouselImages": [
+      "/imgcards/Word of Warcraft Slide 1.jpg",
+      "/imgcards/Word of Warcraft Slide 2.avif",
+      "/imgcards/Word of Warcraft Slide 3.webp",
+      "/imgcards/Word of Warcraft Slide 4.jpg"
+     
+    ],
+    "tags": [
+      "MMORPG",
+      "Fantasia",
+      "Multijugador"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=ijN4EW6meRk"
   },
   {
     "id": 5,
     "title": "Rocket league",
-    "price": "0000",
-    "raking": "4.2",
+    "price": "Gratis",
+    "rating": "4.2",
     "pillDescription": "Accion/Deporte",
-    "img": "/imgcards/Rocket league.jpeg"
+    "img": "/imgcards/Rocket league.jpeg",
+    "synopsis": "Rocket League es un videojuego multijugador que fusiona fútbol con autos propulsados por cohetes, donde equipos compiten para meter un balón gigante en la portería contraria, usando saltos, propulsores y acrobacias aéreas para lograrlo, en un estilo de juego arcade rápido y basado en la física, disponible en varios modos como 1v1, 2v2 y 3v3. A pesar de su popularidad, el universo del juego no tiene una historia profunda oficial; se sabe poco sobre quién conduce los coches o por qué ocurren estos torneos, aunque existen teorías sobre huevos ovoides que observan los partidos. ",
+    "carouselImages": [
+      "/imgcards/Rocket League Slide 1.jpg",
+      "/imgcards/Rocket League Slide 2.jpg",
+      "/imgcards/Rocket League Slide 3.jpeg",
+      "/imgcards/Rocket League Slide 4.jpg"
+      
+    ],
+    "tags": [
+      "Deportes",
+      "Coches",
+      "Multijugador"
+    ],
+    "trailerUrl": "https://youtu.be/Ig5XAB552no?si=QgLeyn2yI7dn1j2K"
   },
   {
     "id": 6,
     "title": "RUST",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Accion/Deporte",
-    "img": "/imgcards/RUST.webp"
+    "price": "89.900 COP",
+    "rating": "4.2",
+    "pillDescription": "Supervivencia/Accion",
+    "img": "/imgcards/RUST.webp",
+    "synopsis": "Rust es un juego de supervivencia creado por Facepunch Studios. La inspiración del videojuego viene de múltiples juegos del género de supervivencia. Su lanzamiento oficial se produjo el 8 de febrero de 2018, y la primera actualización se lanzo el 8 de marzo de 2018.​Pero  aunque estuvo en acceso anticipado desde 2013.  el único objetivo es sobrevivir en una isla hostil, enfrentando hambre, sed, el entorno salvaje, la radiación y, sobre todo, a otros jugadores que son la mayor amenaza, ya que se busca recolectar recursos, construir bases, fabricar armas y forjar alianzas o enemistades para no ser cazado o despojado de todo.",
+    "carouselImages": [
+      "/imgcards/Rust Slide 1.jpeg",
+      "/imgcards/Rust Slide 2.jpg",
+      "/imgcards/Rust Slide 3.webp",
+      "/imgcards/Rust Slide 4.webp"
+    ],
+    "tags": [
+      "Supervivencia",
+      "Multijugador",
+      "Sandbox"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=LGcECozNXEw"
   },
   {
     "id": 7,
     "title": "Among Us",
-    "price": "0000",
-    "raking": "4.2",
+    "price": "15.000 COP",
+    "rating": "4.2",
     "pillDescription": "Multijugador/2D",
-    "img": "/imgcards/AmongUsTV.webp"
+    "img": "/imgcards/AmongUsTV.webp",
+    "synopsis": "Among Us es un juego multijugador en línea de deducción social donde los jugadores son tripulantes en una nave espacial que deben realizar tareas para repararla. Sin embargo, uno o dos jugadores son impostores cuyo objetivo es sabotear y eliminar a los demás sin ser descubiertos. Los tripulantes ganan si completan todas las tareas o si logran identificar y expulsar a todos los impostores, mientras que los impostores ganan si eliminan a la mayoría de la tripulación. ",
+    "carouselImages": [
+      "/imgcards/Among Us Slide 1.png",
+      "/imgcards/Among Us Slide 2.jpg",
+      "/imgcards/Among Us Slide 3.webp",
+      "/imgcards/Among Us Slide 4.webp"
+    ],
+    "tags": [
+      "Social",
+      "Multijugador",
+      "Estrategia"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=NSJ4cESNQfE"
   },
   {
     "id": 8,
     "title": "Apex legends",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/BattleRoyale",
-    "img": "imgcards/Apex Legends.jpg"
+    "price": "Gratis",
+    "rating": "4.2",
+    "pillDescription": "Battle Royale/Hero Shooter",
+    "img": "/imgcards/Apex Legends.jpg",
+    "synopsis": "Apex Legends es un battle royale gratuito ambientado en el universo de Titanfall, donde personajes únicos (Leyendas) con habilidades especiales forman escuadrones para luchar por la fama y la fortuna en arenas peligrosas en los confines del espacio, evolucionando con historias y mapas que cambian con cada temporada. Los jugadores eligen una Leyenda y luchan en partidas de hasta 60 personas para ser el último equipo en pie, combinando disparos tácticos y habilidades únicas en un mundo cruel y en constante expansión. ",
+    "carouselImages": [
+      "/imgcards/Apex Legends.jpg",
+      "/imgcards/Apex Legends Slide 2.webp",  
+      "/imgcards/Apex Legends Slide 3.png",
+      "/imgcards/Apex Legends Slide 4.jpg"
+    ],
+    "tags": [
+      "Battle Royale",
+      "Hero Shooter",
+      "FPS"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=innmNewjkuk"
   },
   {
     "id": 9,
     "title": "Valorant",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/BattleRoyale",
-    "img": "imgcards/Valorant.jpg"
+    "price": "Gratis",
+    "rating": "4.2",
+    "pillDescription": "FPS/Tactico",
+    "img": "/imgcards/Valorant.jpg",
+    "synopsis": "Valorant es un videojuego de disparos táctico en primera persona (shooter) en el que dos equipos de cinco jugadores compiten en un futuro cercano. Los equipos se enfrentan en partidas donde un equipo de atacantes intenta plantar un dispositivo llamado Spike en un sitio designado, mientras que el equipo defensor intenta evitar que lo hagan o desactivarlo si ya ha sido plantado. El juego combina disparos de precisión con habilidades únicas de un elenco de Agentes que representan diferentes culturas y nacionalidades. ",
+    "carouselImages": [
+      "/imgcards/Valorant Slide 1.jpg",
+      "/imgcards/Valorant Slide 2.avif",
+      "/imgcards/Valorant Slide 3.jpg",
+      "/imgcards/Valorant Slide 4.webp"
+
+    ],
+    "tags": [
+      "FPS",
+      "Táctico",
+      "Competitivo"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=e_E9W2vsRbQ" 
   },
   {
     "id": 10,
     "title": "MegaBonk",
-    "price": "0000",
-    "raking": "4.2",
+    "price": "25.000 COP",
+    "rating": "4.2",
     "pillDescription": "Roguelike/Accion",
-    "img": "imgcards/MegaBonk.jpg"
+    "img": "/imgcards/MegaBonk.jpg",
+    "synopsis": "Megabonk es un roguelike de supervivencia en 3D, similar a Vampire Survivors, donde luchas contra oleadas infinitas de enemigos en mapas generados aleatoriamente, recolectando botín para subir de nivel, mejorar armas y habilidades únicas para crear builds poderosas y sobrevivir el mayor tiempo posible, todo con una estética bizarra y humorística llena de memes y personajes peculiares. ",
+    "carouselImages": [
+      "/imgcards/MegaBonk.jpg",
+      "/imgcards/MegaBonk Slide 1.jpg",
+      "/imgcards/MegaBonk Slide 2.avif",
+      "/imgcards/MegaBonk Slide 3.jpg",
+      "/imgcards/MegaBonk Slide 4.jpg"
+      
+    ],
+    "tags": [
+      "Roguelike",
+      "Acción",
+      "Indie"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=PlC4_c2dcGw"
   },
   {
     "id": 11,
     "title": "PICO PARK",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/Cooperativo",
-    "img": "imgcards/PICO PARK.avif"
+    "price": "18.000 COP",
+    "rating": "4.2",
+    "pillDescription": "Cooperativo/Puzzle",
+    "img": "/imgcards/Pico Park Slide 1.jpg",
+    "synopsis": "Pico Park es un juego cooperativo de puzles y acción para 2-8 jugadores donde la colaboración es clave para lograr objetivos simples: conseguir llaves y abrir puertas al final de cada nivel, usando la creatividad para formar estructuras y superar obstáculos, aunque a veces los jugadores pueden entorpecerse entre sí en este divertido caos de trabajo en equipo. ",
+    "carouselImages": [
+      "/imgcards/Pico Park Slide 1.jpg",
+      "/imgcards/Pico Park Slide 2.jpg",
+      "/imgcards/Pico Park Slide 3.jpg",
+      "/imgcards/Pico Park Slide 4.jpg"
+    
+    ],
+    "tags": [
+      "Cooperativo",
+      "Puzzle",
+      "Multijugador"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
   },
   {
     "id": 12,
     "title": "Resident Evil 5",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/Cooperativo",
-    "img": "imgcards/Resident evil 5.avif"
+    "price": "75.000 COP",
+    "rating": "4.2",
+    "pillDescription": "Terror/Accion",
+    "img": "/imgcards/Resident evil 5.avif",
+    "synopsis": "Resident Evil 5 sigue a Chris Redfield y su nueva compañera, Sheva Alomar, en una misión de la BSAA en África para investigar una venta de armas biológicas, pero descubren que una versión avanzada del virus de las plagas, Uroboros, está infectando a la población local, un plan orquestado por el resucitado Albert Wesker y la corporación Tricel para desatar el caos y crear una nueva era de Superhumanos, culminando en una batalla final épica contra Wesker y la revelación de los orígenes del virus. ",
+    "carouselImages": [
+      "/imgcards/Resident evil 5 Slide 1.jpg",
+      "/imgcards/Resident evil 5 Slide 2.jpg",
+      "/imgcards/Resident evil 5 Slide 3.jpg",
+      "/imgcards/Resident evil 5 Slide 4.jpeg"
+    ],
+    "tags": [
+      "Terror",
+      "Acción",
+      "Cooperativo"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=bjoSxNZFeBU"
   },
   {
     "id": 13,
     "title": "Schedule",
-    "price": "0000",
-    "raking": "4.2",
+    "price": "35.000 COP",
+    "rating": "4.2",
     "pillDescription": "Simulacion/Crimen",
-    "img": "imgcards/Schedule.jpeg"
+    "img": "/imgcards/Schedule.jpeg",
+    "synopsis": "Schedule I es un videojuego de simulación de crimen y estrategia desarrollado por TVGS, lanzado en acceso anticipado el 24 de marzo de 2025. En este título, los jugadores asumen el papel de un pequeño distribuidor de drogas que busca expandir su imperio en la ciudad ficticia de Hyland Point. El juego combina elementos de crimen, estrategia y juegos de rol, ofreciendo una experiencia de juego enriquecida y emocionante.",
+    "carouselImages": [
+      "/imgcards/Schedule Slide 4.jpg",
+      "/imgcards/Schedule Slide 2.jpg",
+      "/imgcards/Schedule Slide 1.jpg",
+      "/imgcards/Schedule Slide 3.jpg"
+   
+    ],
+    "tags": [
+      "Simulación",
+      "Crimen",
+      "Estrategia"
+    ],
+    "trailerUrl": "https://youtu.be/fR1-GXVPbuo?si=DZgyjgUAng9Le3cT"
   },
   {
     "id": 14,
     "title": "Dragon Ball Xenoverse",
-    "price": "0000",
-    "raking": "4.2",
+    "price": "95.000 COP",
+    "rating": "4.2",
     "pillDescription": "Anime/Lucha",
-    "img": "imgcards/DBZXenoverse 1.jpg"
+    "img": "/imgcards/DBZXenoverse 1.jpg",
+    "synopsis": "Dragon Ball Xenoverse trata sobre un nuevo personaje creado por el jugador que se une a la Patrulla del Tiempo para corregir alteraciones en la línea temporal de la saga de Dragon Ball. Los villanos Towa y Mira han manipulado la historia, y el jugador debe revivir las batallas clave de Dragon Ball Z para restaurar el orden, aprendiendo nuevas habilidades y personalizando su personaje para luchar en este universo. ",
+    "carouselImages": [
+      "/imgcards/DBZXenoverse Slide 4.jpg",
+      "/imgcards/DBZXenoverse Slide 3.jpg",
+      "/imgcards/DBZXenoverse Slide 1.jpg",
+      "/imgcards/DBZXenoverse Slide 2.jpg"
+     
+    ],
+    "tags": [
+      "Anime",
+      "Lucha",
+      "RPG"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=9tOoBqXbxbU"
   },
   {
     "id": 15,
     "title": "Call of Duty Black Ops 7",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/Accion",
-    "img": "imgcards/Call of Duty Black Ops 7.jpg"
+    "price": "339.900 COP",
+    "rating": "4.3",
+    "pillDescription": "FPS/Accion",
+    "img": "/imgcards/Call of Duty Black Ops 7.jpg",
+    "synopsis": "Call of Duty: Black Ops 7 se sitúa en 2035, donde el mundo está al borde del caos por conflictos y guerra psicológica, con David Mason liderando un equipo de élite en una misión encubierta en la ciudad mediterránea de Avalon, descubriendo una trama que los arrastrará a su pasado, redefiniendo la campaña con un enfoque cooperativo y una historia que explora el miedo y la tecnología futurista, además de incluir un multijugador innovador y un nuevo capítulo de Zombis en el Éter Oscuro. ",
+    "carouselImages": [
+      "/imgcards/Call of Duty Black Ops 7.jpg",
+      "/imgcards/Call of Duty Black Ops 7 Slide 1.jpg",
+      "/imgcards/Call of Duty Black Ops 7 Slide 2.jpg",
+      "/imgcards/Call of Duty Black Ops 7 Slide 3.avif",
+      "/imgcards/Call of Duty Black Ops 7 Slide 4.avif"
+      
+    ],
+    "tags": [
+      "FPS",
+      "Acción",
+      "Multijugador",
+      "Zombies"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=aC9woIhDHpk"
   },
   {
     "id": 16,
     "title": "Project Zomboid",
-    "price": "0000",
-    "raking": "4.2",
+    "price": "52.000 COP",
+    "rating": "4.2",
     "pillDescription": "Supervivencia/Terror",
-    "img": "imgcards/Project zomboid.jpg"
+    "img": "/imgcards/Project zomboid.jpg",
+    "synopsis": "La historia de Project Zomboid se centra en un apocalipsis zombi en el condado de Knox, Kentucky, comenzando en julio de 1993 tras un brote de la infección Nox originada por una salsa de hamburguesas contaminada en la cadena Spifos. El gobierno cuarentena la zona, y el juego te pone en la piel de un superviviente que debe resistir el mayor tiempo posible en un mundo hostil, marcado por la inevitabilidad de la muerte, con elementos de lore narrados por transmisiones de radio y televisión y eventos que revelan el pánico y el colapso social. El juego ofrece una experiencia de supervivencia apocalíptica con elementos de terror.",
+    "carouselImages": [
+      "/imgcards/Project zomboid Slide 1.jpg",
+      "/imgcards/Project zomboid Slide 2.jpg",
+      "/imgcards/Project zomboid Slide 3.jpg",
+      "/imgcards/Project zomboid Slide 4.jpg"
+    ],
+    "tags": [
+      "Supervivencia",
+      "Zombies",
+      "Sandbox"
+    ],
+    "trailerUrl": "https://youtu.be/nPbsDmzZ3Oc?si=Ee2gLw0LWNW5L1or"
   },
   {
     "id": 17,
     "title": "Rainbow Six Siege X",
-    "price": "0000",
-    "raking": "4.2",
+    "price": "120.000 COP",
+    "rating": "4.2",
     "pillDescription": "FPS/Tactico",
-    "img": "imgcards/Rainbow Six.avif"
+    "img": "/imgcards/Rainbow Six.avif",
+    "synopsis": "Tom Clancy's Rainbow Six Siege es un shooter táctico en primera persona multijugador 5v5 centrado en la acción antiterrorista, donde equipos de atacantes y defensores con Operadores únicos (agentes especiales) se enfrentan en escenarios destructibles, exigiendo planificación, trabajo en equipo y el uso de gadgets para cumplir objetivos como asegurar áreas, rescatar rehenes o desactivar bombas, destacando la estrategia y el entorno interactivo sobre el combate frenético. ",
+    "carouselImages": [
+      "/imgcards/Rainbow Six.avif",
+      "/imgcards/Rainbow Six Slide 4.jpg",
+      "/imgcards/Rainbow Six Slide 2.jpg",
+      "/imgcards/Rainbow Six Slide 3.jpg",
+      "/imgcards/Rainbow Six Slide 1.jpg"
+      
+    ],
+    "tags": [
+      "FPS",
+      "Táctico",
+      "Competitivo"
+    ],
+    "trailerUrl": "https://youtu.be/BI9fgQY0d5I?si=k53Qvqov7APVuiRc"
   },
   {
     "id": 18,
     "title": "Doom Eternal",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "FPS/Tactico",
-    "img": "imgcards/Doom eternal.jpg"
+    "price": "149.900 COP",
+    "rating": "4.2",
+    "pillDescription": "FPS/Accion",
+    "img": "/imgcards/Doom eternal.jpg",
+    "synopsis": "Doom Eternal es la continuación directa de Doom (2016), donde el Doom Slayer debe defender la Tierra de una invasión demoníaca a gran escala, frustrando los planes de los alienígenas Maykrs de exterminar a la humanidad. El jugador, como Slayer, debe atravesar dimensiones y enfrentarse a hordas de demonios utilizando un arsenal mejorado y un combate frenético que combina disparos, parkour y ejecución de enemigos para obtener recursos vitales como vida, munición y armadura. La trama se centra en cazar a tres sacerdotes y detener a la entidad Maker, culminando en una épica batalla final contra el Señor Oscuro en su fortaleza, Immora, como parte de la saga The Ancient Gods",
+    "carouselImages": [
+      "/imgcards/Doom eternal Slide 5.jpg",
+      "/imgcards/Doom eternal Slide 1.jpg",
+      "/imgcards/Doom eternal Slide 2.png",
+      "/imgcards/Doom eternal Slide 3.jpg",
+      "/imgcards/Doom eternal Slide 4.jpg"
+      
+    ],
+    "tags": [
+      "FPS",
+      "Acción",
+      "Demonios"
+    ],
+    "trailerUrl": "https://youtu.be/_UuktemkCFI?si=Kb0HhmDTHsk-epA4"
   },
   {
     "id": 19,
     "title": "Asseto Corsa",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Carreras",
-    "img": "imgcards/Asseto Corsa.avif"
+    "price": "89.900 COP",
+    "rating": "4.2",
+    "pillDescription": "Carreras/Simulacion",
+    "img": "/imgcards/Asseto Corsa.avif",
+    "synopsis": "Assetto Corsa es un simulador de carreras realista desarrollado por Kunos Simulazioni, enfocado en la física precisa y la experiencia auténtica de conducción, con coches y circuitos licenciados y escaneados a láser, ofreciendo modos para un jugador y multijugador, destacando por su fidelidad y opciones de personalización extrema para una conducción Pura y no arcade",
+    "carouselImages": [
+      "/imgcards/Asseto Corsa Slide 1.jpg",
+      "/imgcards/Asseto Corsa Slide 2.jpg",
+      "/imgcards/Asseto Corsa Slide 3.jpg",
+      "/imgcards/Asseto Corsa Slide 4.jpg"
+     
+    ],
+    "tags": [
+      "Carreras",
+      "Simulación",
+      "Realista"
+    ],
+    "trailerUrl": "https://youtu.be/TDFN-E30jhU?si=ilk2140Xm0WgqCEd"
   },
   {
     "id": 20,
     "title": "Call of Duty Black ops 3",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Black ops 3.jpeg"
+    "price": "199.900 COP",
+    "rating": "4.2",
+    "pillDescription": "FPS/Accion",
+    "img": "/imgcards/Black ops 3.jpeg",
+    "synopsis": "Call of Duty: Black Ops III se sitúa en un futuro distópico (2065) donde la biotecnología y mejoras cibernéticas crean supersoldados; la trama sigue a un equipo de operaciones encubiertas luchando contra una IA corrupta llamada Corvus que controla mentes a través de interfaces neuronales (DNI), llevando a una narrativa de conspiraciones, pérdida de identidad y exploración de los límites entre humanos y máquinas en un mundo post-cambio climático, con la campaña enfocada en el cooperativo de 4 jugadores y un diseño de niveles más abierto. ",
+    "carouselImages": [
+      "/imgcards/Black ops 3 Slide 3.jpg",
+      "/imgcards/Black ops 3 Slide 1.jpg",
+      "/imgcards/Black ops 3 Slide 2.jpg",
+      "/imgcards/Black ops 3 Slide 4.jpg",
+      "/imgcards/Black ops 3 Slide 5.jpg",
+      "/imgcards/Black ops 3 Slide 6.jpg"
+      
+    ],
+    "tags": [
+      "FPS",
+      "Futurista",
+      "Multijugador"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=yjec0ycjyqY"
   },
   {
     "id": 21,
     "title": "R.E.P.O",
     "price": "20.000 COP",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Repo.jpg"
+    "rating": "4.2",
+    "pillDescription": "Accion/Indie",
+    "img": "/imgcards/Repo.jpg",
+    "synopsis": "R.E.P.O. es un juego de terror cooperativo viral donde hasta seis jugadores asumen roles de robots prescindibles para extraer objetos valiosos de lugares embrujados y peligrosos, cumpliendo una cuota para un misterioso Taxman y escapando, todo con físicas exageradas y chat de voz de proximidad, similar a Lethal Company pero con su propio toque cómico-terrorífico, destacando por la física de los objetos y el trabajo en equipo. ",
+    "carouselImages": [
+      "/imgcards/Repo Slide 4.png",
+      "/imgcards/Repo Slide 1.jpg",
+      "/imgcards/Repo Slide 2.avif",
+      "/imgcards/Repo Slide 3.avif"
+      
+    ],
+    "tags": [
+      "Acción",
+      "Indie",
+      "Plataformas"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
   },
   {
     "id": 22,
-    "title": "Left 4 Dead",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/left4.avif"
+    "title": "Left 4 Dead 2",
+    "price": "45.000 COP",
+    "rating": "4.2",
+    "pillDescription": "Terror/Cooperativo",
+    "img": "/imgcards/left4.avif",
+    "synopsis": "Left 4 Dead 2 sigue a cuatro nuevos supervivientes (Coach, Ellis, Nick y Rochelle) en el sur de EE. UU., tres semanas después del brote zombi, luchando contra hordas de infectados desde Savannah, Georgia, hasta Nueva Orleans, Luisiana, buscando desesperadamente un punto de extracción para escapar de la pandemia y sus mutaciones, todo mientras la CEDA intenta establecer cuarentenas y evacuar a los pocos afortunados, con el Director de IA ajustando dinámicamente la dificultad para una experiencia única. ",
+    "carouselImages": [
+      "/imgcards/Left4Dead Slide 3.avif",
+      "/imgcards/Left4Dead Slide 4.jpg",
+      "/imgcards/Left4Dead Slide 1.webp",
+      "/imgcards/Left4Dead Slide 2.webp",
+      "/imgcards/Left4Dead Slide 5.jpg"
+    
+    ],
+    "tags": [
+      "Terror",
+      "Cooperativo",
+      "Zombies"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=Wx3kZy3Z-sw"
   },
   {
     "id": 23,
     "title": "Terraria",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Terraria.jpg"
+    "price": "35.000 COP",
+    "rating": "4.2",
+    "pillDescription": "Aventura/Sandbox",
+    "img": "/imgcards/Terraria.jpg",
+    "synopsis": "Terraria es un videojuego de mundo abierto en 2D de acción, aventura y supervivencia, inspirado en juegos como Minecraft y Metroid. Los jugadores se sumergen en un mundo bidimensional generado proceduralmente donde cavan, luchan, exploran y construyen para crear objetos y armas, a la vez que derrotan enemigos y jefes para progresar. Aunque no tiene objetivos predefinidos, la progresión del juego se centra en derrotar jefes para desbloquear nuevo contenido y desafíos",
+    "carouselImages": [
+      "/imgcards/Terraria Slide 5.jpg",
+      "/imgcards/Terraria Slide 3.png",
+      "/imgcards/Terraria Slide 1.webp",
+      "/imgcards/Terraria Slide 4.png"
+    
+    ],
+    "tags": [
+      "Sandbox",
+      "Aventura",
+      "Exploración"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=w7uOhFTrrq0"
   },
   {
     "id": 24,
     "title": "Hollow Knight: Silksong",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Silksong.jpg"
+    "price": "89.900 COP",
+    "rating": "4.2",
+    "pillDescription": "Metroidvania/Accion",
+    "img": "/imgcards/Silksong.jpg",
+    "synopsis": "En Hollow Knight: Silksong, la sinopsis sigue a Hornet, la princesa protectora de Hallownest, quien es capturada y transportada a una tierra desconocida y en ruinas llamada Pharloom (o Telalejana). El objetivo de Hornet es ascender a la cima de este nuevo reino, enfrentándose a sus peligros y descubriendo los secretos de su propio linaje y pasado",
+    "carouselImages": [
+      "/imgcards/Silksong Slide 2.jpg",
+      "/imgcards/Silksong Slide 1.webp",
+      "/imgcards/Silksong Slide 3.avif",
+      "/imgcards/Silksong Slide 4.jpg",
+      "/imgcards/Silksong Slide 5.jpg",
+      "/imgcards/Silksong Slide 6.jpg"
+   
+    ],
+    "tags": [
+      "Metroidvania",
+      "Plataformas",
+      "Indie"
+    ],
+    "trailerUrl": "https://youtu.be/6XGeJwsUP9c?si=s1K3a1_BH1KaSy1C"
   },
   {
     "id": 25,
     "title": "Stardew Valley",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Stardew Valley.jpg"
+    "price": "42.000 COP",
+    "rating": "4.2",
+    "pillDescription": "Simulacion/RPG",
+    "img": "/imgcards/Stardew Valley.jpg",
+    "synopsis": "Stardew Valley es un RPG de simulación de vida donde heredas una granja descuidada de tu abuelo y escapas de una vida corporativa monótona para revitalizarla en el idílico valle, cultivando, criando animales, pescando, minando y explorando, mientras te integras en la comunidad de Pelican Town, haces amigos, te casas y restauras el antiguo Centro Cívico frente al poder de la corporación Joja. ",
+    "carouselImages": [
+      "/imgcards/Stardew Valley.jpg",
+      "/imgcards/Stardew Valley Slide 1.png",
+      "/imgcards/Stardew Valley Slide 2.webp",
+      "/imgcards/Stardew Valley Slide 3.jpg",
+      "/imgcards/Stardew Valley Slide 4.jpg"
+      
+    ],
+    "tags": [
+      "Simulación",
+      "Granja",
+      "RPG"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=ot7uXNQskhs"
   },
   {
     "id": 26,
     "title": "Genshin Impact",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Genshin impact.avif"
+    "price": "Gratis",
+    "rating": "4.2",
+    "pillDescription": "RPG/Aventura",
+    "img": "/imgcards/Genshin impact.avif",
+    "synopsis": "Genshin Impact es un RPG de mundo abierto ambientado en el fantástico continente de Teyvat, donde controlas al Viajero, un aventurero interestelar que busca a su hermano perdido tras ser separados por una diosa. Para encontrarlo, exploras siete naciones, cada una con su Arconte y un elemento, te unes a un elenco diverso de personajes con habilidades únicas, resuelves acertijos y combates enemigos combinando los siete elementos (Anemo, Geo, Electro, Dendro, Hydro, Pyro, Cryo) para desvelar los misterios de este vasto mundo",
+    "carouselImages": [
+      "/imgcards/Genshin impact Slide 4.jpg",
+      "/imgcards/Genshin impact Slide 1.jpg",
+      "/imgcards/Genshin impact Slide 2.jpeg",
+      "/imgcards/Genshin impact Slide 3.avif",
+      "/imgcards/Genshin impact Slide 5.avif"
+   
+    ],
+    "tags": [
+      "RPG",
+      "Aventura",
+      "Gacha"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=TAlKhARUcoY"
   },
   {
     "id": 27,
     "title": "Resident Evil Village",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Village Resident Evil.jpg"
+    "price": "179.900 COP",
+    "rating": "4.2",
+    "pillDescription": "Terror/Supervivencia",
+    "img": "/imgcards/Village Resident Evil.jpg",
+    "synopsis": "Resident Evil Village sigue a Ethan Winters años después de los eventos de RE7, quien vive una vida tranquila con su esposa Mia y su hija Rose hasta que un día, Chris Redfield irrumpe, asesina a Mia y secuestra a Rose, llevando a Ethan a una misteriosa aldea europea habitada por criaturas mutantes para recuperarla, desatando una nueva pesadilla de terror de supervivencia",
+    "carouselImages": [
+      "/imgcards/Village Resident Evil Slide 4.jpeg",
+      "/imgcards/Village Resident Evil Slide 1.webp",
+      "/imgcards/Village Resident Evil Slide 2.jpg",
+      "/imgcards/Village Resident Evil Slide 3.jpg",
+      "/imgcards/Village Resident Evil Slide 6.jpg",
+      "/imgcards/Village Resident Evil Slide 5.webp"
+    
+    ],
+    "tags": [
+      "Terror",
+      "Supervivencia",
+      "Acción"
+    ],
+    "trailerUrl": "https://youtu.be/26tay8lMZW4?si=fOz2Knia4mt48w4N"
   },
   {
     "id": 28,
     "title": "South Park: Retaguardia en peligro",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/South park Game.webp"
+    "price": "129.900 COP",
+    "rating": "4.2",
+    "pillDescription": "RPG/Comedia",
+    "img": "/imgcards/South park Game.webp",
+    "synopsis": "South Park: Retaguardia en Peligro (The Fractured but Whole) es un RPG donde el Chico Nuevo y sus amigos se convierten en superhéroes, pero una disputa por una franquicia cinematográfica los divide en dos bandos (Mapache y Amigos vs. Colegas de la Libertad), desatando una Guerra civil entre ellos mientras luchan contra villanos como el Profesor Caos, todo mientras el Chico Nuevo debe elegir un bando y el humor satírico de la serie critica la cultura de los superhéroes y temas sociales. ",
+    "carouselImages": [
+      "/imgcards/South park Game Slide 3.webp",
+      "/imgcards/South park Game Slide 4.jpg",
+      "/imgcards/South park Game Slide 1.jpeg",
+      "/imgcards/South park Game Slide 2.png",
+      "/imgcards/South park Game Slide 5.webp"
+    ],
+    "tags": [
+      "RPG",
+      "Comedia",
+      "South Park"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=6GZ_c6TI0xU"
   },
   {
     "id": 29,
     "title": "Borderland 4",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Borderland 4.avif"
+    "price": "299.900 COP",
+    "rating": "4.2",
+    "pillDescription": "FPS/RPG",
+    "img": "/imgcards/Borderland 4.avif",
+    "synopsis": "La sinopsis de Borderlands 4 sitúa a los jugadores como nuevos Buscadores de la Cueva en el planeta Kairos, un mundo oprimido por el dictatorial Guardián del Tiempo, que ha desatado el caos al destruir su escudo protector. Los jugadores se unen a una resistencia para derrocar al tirano, enfrentándose a enemigos variados mientras exploran un planeta más abierto con nuevas mecánicas de movimiento como gancho y planeo, y personalizan un arsenal masivo con sistemas de Piezas con Licencia",
+    "carouselImages": [
+      "/imgcards/Borderland 4 Slide 3.jpg",
+      "/imgcards/Borderland 4 Slide 1.jpg",
+      "/imgcards/Borderland 4 Slide 2.avif",
+      "/imgcards/Borderland 4 Slide 4.avif",
+      "/imgcards/Borderland 4 Slide 5.webp"
+    ],  
+    "tags": [
+      "FPS",
+      "RPG",
+      "Looter Shooter"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=axI1s8KhBk8"
   },
   {
     "id": 30,
     "title": "Resident evil: 4 Remake",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Resident 4 Remake.webp"
+    "price": "219.900 COP",
+    "rating": "4.2",
+    "pillDescription": "Terror/Accion",
+    "img": "/imgcards/Resident 4 Remake.webp",
+    "synopsis": " Resident Evil 4 Remake sigue a Leon S. Kennedy, seis años después de Raccoon City, enviado a un aislado pueblo europeo para rescatar a Ashley Graham, la hija del presidente de EE. UU., secuestrada por una misteriosa secta llamada Los Iluminados, quienes controlan a los aldeanos con un parásito llamado Las Plagas , sumergiendo a Leon en una sangrienta pesadilla de terror y supervivencia contra enemigos más allá de los zombies tradicionales. ",
+    "carouselImages": [
+      "/imgcards/Resident 4 Remake Slide 3.jpg",
+      "/imgcards/Resident 4 Remake Slide 1.webp",
+      "/imgcards/Resident 4 Remake Slide 2.jpg",
+      "/imgcards/Resident 4 Remake Slide 4.jpg",
+      "/imgcards/Resident 4 Remake Slide 5.png"
+      
+    ],
+    "tags": [
+      "Terror",
+      "Acción",
+      "Survival Horror"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=9iy6gHDc1aE"
   },
   {
     "id": 31,
     "title": "Mortal Kombat 1",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Mortal Kombat 1.jpeg"
+    "price": "249.900 COP",
+    "rating": "4.2",
+    "pillDescription": "Lucha/Violento",
+    "img": "/imgcards/Mortal Kombat 1.jpeg",
+    "synopsis": "presenta un reinicio del universo de la franquicia, donde el Dios del Fuego Liu Kang ha forjado una nueva línea temporal con la esperanza de paz. Tras los eventos de Mortal Kombat 11: Aftermath, Liu Kang, ahora ascendido a Dios del Fuego y Guardián del Tiempo, reinicia la historia desde cero. Su objetivo es crear una era pacífica, libre de las amenazas y conflictos del pasado, otorgando a los reinos la oportunidad de encontrar su propio destino. La paz se ve amenazada cuando un misterioso y poderoso adversario, más tarde revelado como una versión titán de Shang Tsung proveniente de otra línea temporal, emerge para corromper esta nueva era. Este villano recluta a su versión local de Shang Tsung y a otros, como Quan Chi y Sindel, para desatar el caos y asegurar su propia supremacía en el multiverso.",
+    "carouselImages": [
+      "/imgcards/Mortal Kombat 1 Slide 5.jpeg",
+      "/imgcards/Mortal Kombat 1 Slide 1.png",
+      "/imgcards/Mortal Kombat 1 Slide 2.jpg",
+      "/imgcards/Mortal Kombat 1 Slide 3.jpeg",
+      "/imgcards/Mortal Kombat 1 Slide 4.png"
+      
+    ],
+    "tags": [
+      "Lucha",
+      "Violento",
+      "Competitivo"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=UZ6eFEjFfJ0"
   },
   {
     "id": 32,
     "title": "Garry's Mod",
-    "price": "0000",
-    "raking": "4.2",
-    "pillDescription": "Multijugador/accion",
-    "img": "imgcards/Garrys mod.jpg"
+    "price": "38.000 COP",
+    "rating": "4.2",
+    "pillDescription": "Sandbox/Fisicas",
+    "img": "/imgcards/Garrys mod.jpg",
+    "synopsis": "Garry's Mod (GMod) es un juego sandbox de mundo abierto sin metas predefinidas, que ofrece un entorno para que los jugadores experimenten libremente con el motor físico de Half-Life 2, creando sus propias máquinas, estructuras o situaciones absurdas usando objetos del juego y contenido personalizado. Su esencia radica en la libertad total para jugar y construir, complementada por una vasta comunidad que crea modos de juego populares como Trouble in Terrorist Town (TTT) o Prop Hunt, transformándolo en una plataforma para infinitas experiencias en línea. ",
+    "carouselImages": [
+      "/imgcards/Garrys mod Slide 3.jpg",
+      "/imgcards/Garrys mod Slide 1.jpg",
+      "/imgcards/Garrys mod Slide 2.jpg",
+      "/imgcards/Garrys mod Slide 4.png",
+      "/imgcards/Garrys mod Slide 5.jpg"
+     
+    ],
+    "tags": [
+      "Sandbox",
+      "Física",
+      "Creativo"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=rtu5kxdqL_8"
   },
   {
     "id": 33,
     "title": "Grand Theft Auto V",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/GTA 5.jpg"
+    "price": "129.900 COP",
+    "rating": "4.8",
+    "pillDescription": "Mundo Abierto/Accion",
+    "img": "/imgcards/GTA 5.jpg",
+    "synopsis": "Grand Theft Auto V (GTA V) sigue las historias entrelazadas de tres criminales muy diferentes en la ciudad de Los Santos: Franklin Clinton, un joven gánster callejero; Michael De Santa, un ladrón de bancos retirado; y Trevor Philips, un psicópata violento, todos involucrados en una serie de atracos peligrosos mientras lidian con mafias, el gobierno y sus propios demonios, en una ciudad como Los Angeles lleno de acción y desorden. ",
+    "carouselImages": [
+      "/imgcards/GTA 5 Slide 6.jpg",
+      "/imgcards/GTA 5 Slide 1.jpg",
+      "/imgcards/GTA 5 Slide 2.jpg",
+      "/imgcards/GTA 5 Slide 3.jpg",
+      "/imgcards/GTA 5 Slide 4.jpg",
+      "/imgcards/GTA 5 Slide 5.jpg"
+      
+    ],
+    "tags": [
+      "Mundo Abierto",
+      "Acción",
+      "Crimen"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=QkkoHAzjnUs"
   },
   {
     "id": 34,
     "title": "Red Dead Redemption II",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/RDR II.avif"
+    "price": "199.900 COP",
+    "rating": "4.8",
+    "pillDescription": "Mundo Abierto/Western",
+    "img": "/imgcards/RDR II.avif",
+    "synopsis": "trata sobre la historia de Arthur Morgan y la pandilla Van der Linde en Estados Unidos en 1899, en los últimos días del Salvaje Oeste. Después de un robo fallido, la banda huye y es perseguida por agentes federales y cazarrecompensas, viéndose forzada a robar y luchar para sobrevivir. El juego explora las divisiones internas de la banda y la lucha de Arthur entre sus lealtades y sus propios ideales.  ",
+    "carouselImages": [
+      "/imgcards/RDR II Slide 1.jpg",
+      "/imgcards/RDR II Slide 2.jpeg",
+      "/imgcards/RDR II Slide 3.jpg",
+      "/imgcards/RDR II Slide 4.webp",
+      "/imgcards/RDR II Slide 5.png"
+      
+    ],
+    "tags": [
+      "Mundo Abierto",
+      "Western",
+      "Aventura"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=gmA6MrX81z4"
   },
   {
     "id": 35,
     "title": "God of War Ragnarok",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/GOD OF WAR RAGNAROL.jpg"
+    "price": "279.900 COP",
+    "rating": "4.8",
+    "pillDescription": "Accion/Aventura",
+    "img": "/imgcards/GOD OF WAR RAGNAROL.jpg",
+    "synopsis": "God of War Ragnarök retoma la saga nórdica unos años después, con Kratos y un Atreus adolescente enfrentando el inminente Ragnarök, un evento profetizado que trae el fin del mundo, mientras Atreus busca respuestas sobre su identidad como Loki y cómo evitar la catástrofe, obligando a Kratos a luchar contra dioses y monstruos a través de los Nueve Reinos para proteger a su familia y superar su pasado, explorando temas de destino, familia y redención. ",
+    "carouselImages": [
+      "/imgcards/GOD OF WAR RAGNAROK Slide 1.jpg",
+      "/imgcards/GOD OF WAR RAGNAROK Slide 2.jpg",
+      "/imgcards/GOD OF WAR RAGNAROK Slide 3.jpg",
+      "/imgcards/GOD OF WAR RAGNAROK Slide 4.webp",
+      "/imgcards/GOD OF WAR RAGNAROK Slide 5.jpg"
+    
+    ],
+    "tags": [
+      "Acción",
+      "Aventura",
+      "Mitología"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=EE-4GvjKcfs"
   },
   {
     "id": 36,
     "title": "Gears of War Reloaded",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/Gears of war Reloaded.jpg"
+    "price": "229.900 COP",
+    "rating": "4.8",
+    "pillDescription": "Shooter/Accion",
+    "img": "/imgcards/Gears of war Reloaded.jpg",
+    "synopsis": "Gears of War: Reloaded es la remasterización definitiva del Gears of War original, un shooter en tercera persona que se centra en la campaña donde el sargento Marcus Fenix y el Pelotón Delta (incluyendo a Dom Santiago, Baird, Cole) luchan contra los monstruos Locust para salvar a la humanidad para luchar contra la infernal horda Locust que amenaza a la humanidad en el planeta Sera.",
+    "carouselImages": [
+      "/imgcards/Gears of war Reloaded.jpg",
+      "/imgcards/Gears of war Reloaded Slide 5.jpg",
+      "/imgcards/Gears of war Reloaded Slide 1.webp",
+      "/imgcards/Gears of war Reloaded Slide 2.jpg",
+      "/imgcards/Gears of war Reloaded Slide 3.jpg",
+      "/imgcards/Gears of war Reloaded Slide 4.avif"
+      
+    ],
+    "tags": [
+      "Shooter",
+      "Acción",
+      "Cooperativo"
+    ],
+    "trailerUrl": "https://youtu.be/vx8cUpL40Kc?si=cJnEiwvoyRARVOht"
   },
   {
     "id": 37,
     "title": "Skate 4",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/Skate.jpg"
+    "price": "189.900 COP",
+    "rating": "4.8",
+    "pillDescription": "Deportes/Skate",
+    "img": "/imgcards/Skate.jpg",
+    "synopsis": "kate (conocido popularmente como Skate 4) no tiene una sinopsis narrativa tradicional, sino que se centra en una experiencia sandbox multijugador gratuita en el mundo abierto y dinámico de San Vansterdam, donde los jugadores exploran, patinan, personalizan sus personajes y tablas, y crean sus propios desafíos y contenido, fomentando la comunidad y la expresión personal con controles mejorados de estilo Flick-It. ",
+    "carouselImages": [
+      "/imgcards/Skate Slide 4.avif",
+      "/imgcards/Skate Slide 1.jpg",
+      "/imgcards/Skate Slide 2.avif",
+      "/imgcards/Skate Slide 3.jpg"
+      
+    ],
+    "tags": [
+      "Deportes",
+      "Skate",
+      "Mundo Abierto"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=-Mi9EKoBCSg"
   },
   {
     "id": 38,
     "title": "EA SPORTS FC™ 25",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/EA SPORTS FC™ 25.jpg"
+    "price": "259.900 COP",
+    "rating": "4.8",
+    "pillDescription": "Deportes/Futbol",
+    "img": "/imgcards/EA SPORTS FC™ 25.jpg",
+    "synopsis": "EA SPORTS FC™ 25 se centra en la autenticidad y la innovación de juego, destacando el debut del Modo Carrera femenino, la integración de IA avanzada con FC IQ para movimientos más realistas, y el nuevo modo frenético de 5v5 Rush, ofreciendo más control táctico y opciones de juego cooperativo, todo impulsado por datos reales de más de 19,000 jugadores y licencias globales auténticas. ",
+    "carouselImages": [
+      "/imgcards/EA SPORTS FC™ 25 Slide 1.jpg",
+      "/imgcards/EA SPORTS FC™ 25 Slide 2.jpg",
+      "/imgcards/EA SPORTS FC™ 25 Slide 3.jpg"
+      
+    ],
+    "tags": [
+      "Deportes",
+      "Fútbol",
+      "Simulación"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=XhP3Xh4LMA8"
   },
   {
     "id": 39,
     "title": "Halo Master Chief Collection",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/Halo master chief collection.jpg"
+    "price": "149.900 COP",
+    "rating": "4.8",
+    "pillDescription": "FPS/Ciencia Ficcion",
+    "img": "/imgcards/Halo master chief collection.jpg",
+    "synopsis": "Halo: The Master Chief Collection no es una sola, sino la historia épica del Jefe Maestro (Spartan John-117), un super soldado que lucha por la supervivencia de la humanidad contra la amenaza alienígena Covenant en el siglo 26, recopilando los seis primeros juegos de la saga principal en una colección remasterizada para Xbox y PC, ofreciendo campañas y multijugador unificados y mejorados. ",
+    "carouselImages": [
+      "/imgcards/Halo master chief collection Slide 3.jpg",
+      "/imgcards/Halo master chief collection Slide 1.jpg",
+      "/imgcards/Halo master chief collection Slide 2.webp",
+      "/imgcards/Halo master chief collection Slide 4.avif",
+      "/imgcards/Halo master chief collection Slide 5.jpg",
+      "/imgcards/Halo master chief collection Slide 6.webp"
+      
+    ],
+    "tags": [
+      "FPS",
+      "Ciencia Ficción",
+      "Multijugador"
+    ],
+    "trailerUrl": "https://youtu.be/ZDvYJGquXgE?si=MpruFB3hOpaaAou_"
   },
   {
     "id": 40,
     "title": "Call of Duty Warzone",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/Call of duty Warzone.avif"
+    "price": "Gratis",
+    "rating": "4.8",
+    "pillDescription": "Battle Royale/FPS",
+    "img": "/imgcards/Call of duty Warzone.avif",
+    "synopsis": "Call of Duty: Warzone es un videojuego gratuito de tipo Battle Royale donde hasta 150 jugadores (en escuadrones o solos) luchan por ser el último equipo en pie en mapas gigantescos como Verdansk o Isla Renacimiento, recolectando armas, equipamiento y dinero mientras una zona de gas venenoso reduce el área de juego, incorporando modos de juego por tiempo limitado y eventos temáticos, como los de zombis, para una experiencia de disparos intensa y de supervivencia. ",
+    "carouselImages": [
+      "/imgcards/Call of duty Warzone Slide 1.png",
+      "/imgcards/Call of duty Warzone Slide 2.jpg",
+      "/imgcards/Call of duty Warzone Slide 3.jpg",
+      "/imgcards/Call of duty Warzone Slide 4.jpg",
+      "/imgcards/Call of duty Warzone Slide 5.jpg"
+    ],
+    "tags": [
+      "Battle Royale",
+      "FPS",
+      "Gratis"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=0E44DClsX5Q"
   },
   {
     "id": 41,
     "title": "Peak",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/Peak.jpg"
+    "price": "32.000 COP",
+    "rating": "4.8",
+    "pillDescription": "Aventura/Indie",
+    "img": "/imgcards/Peak.jpg",
+    "synopsis": "PEAK es un juego cooperativo de escalada en primera persona donde tú y tus amigos (o en solitario) debéis ascender una montaña misteriosa en una isla para ser rescatados, con mecánicas que exigen comunicación y coordinación, ya que un error puede ser fatal, con un mapa que cambia diariamente y un enfoque en la supervivencia, gestión de recursos y situaciones cómicas. ",
+    "carouselImages": [
+      "/imgcards/Peak Slide 3.avif",
+      "/imgcards/Peak Slide 1.webp",
+      "/imgcards/Peak Slide 2.webp",
+      "/imgcards/Peak Slide 4.jpg"
+     
+    ],
+    "tags": [
+      "Aventura",
+      "Indie",
+      "Narrativa"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
   },
   {
     "id": 42,
     "title": "Counter Strike",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/CSGO.jpg"
+    "price": "Gratis",
+    "rating": "4.8",
+    "pillDescription": "FPS/Tactico",
+    "img": "/imgcards/CSGO.jpg",
+    "synopsis": "Counter-Strike 2 (CS2) es un shooter táctico multijugador gratuito que actualiza el clásico CS:GO con el motor Source 2, trayendo gráficos modernizados, físicas mejoradas (especialmente en el humo), y una infraestructura de red de última generación, manteniendo la esencia competitiva de Terroristas vs. Antiterroristas con modos basados en objetivos (plantar/desactivar bomba, rescate de rehenes) y un sistema económico, siendo un gran salto técnico y jugable para la franquicia. ",
+    "carouselImages": [
+      "/imgcards/CSGO Slide 3.jpg",
+      "/imgcards/CSGO Slide 4.webp",
+      "/imgcards/CSGO Slide 1.webp",
+      "/imgcards/CSGO Slide 2.png",
+      "/imgcards/CSGO Slide 5.webp"
+      
+    ],
+    "tags": [
+      "FPS",
+      "Táctico",
+      "Competitivo"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=edYCtaNueQY"
   },
   {
     "id": 43,
     "title": "Dragon ball Xenoverse 2",
-    "price": "12.565,05 COP",
-    "raking": "4.8",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/DGX 2.jpg"
+    "price": "95.000 COP",
+    "rating": "4.8",
+    "pillDescription": "Anime/Lucha",
+    "img": "/imgcards/DGX 2.jpg",
+    "synopsis": "Dragon Ball Xenoverse 2 es un juego donde te conviertes en un Patrullero del Tiempo para proteger la historia de Dragon Ball de amenazas que intentan alterarla, como los villanos Towa y Mira, o eventos misteriosos causados por Fu y otros enemigos. Tu misión es viajar a momentos clave de las sagas de Dragon Ball, corregir las paradojas temporales y entrenar con personajes icónicos en la nueva y vasta Ciudad Conton, personalizando tu propio guerrero para salvar el pasado y el futuro. ",
+    "carouselImages": [
+      "/imgcards/DGX 2 Slide 5.webp",
+      "/imgcards/DGX 2 Slide 1.webp",
+      "/imgcards/DGX 2 Slide 2.webp",
+      "/imgcards/DGX 2 Slide 3.jpg",
+      "/imgcards/DGX 2 Slide 4.jpg"
+     
+    ],
+    "tags": [
+      "Anime",
+      "Lucha",
+      "RPG"
+    ],
+    "trailerUrl": "https://www.youtube.com/watch?v=1dA6yk2mn7M"
   },
   {
     "id": 44,
-    "title": "Halo infinite",
-    "price": "12.565,05 COP",
-    "raking": "4.5",
-    "pillDescription": "Sandbox / Aventura",
-    "img": "/imgcards/Halo infinite.jpg"
+    "title": "Halo Infinite",
+    "price": "95.000 COP",
+    "rating": "4.8",
+    "pillDescription": "Disparos/Lucha",
+    "img": "/imgcards/Halo infinite.jpg",
+    "synopsis": "Halo Infinite sigue al Jefe Maestro en el anillo Forerunner de Zeta Halo, donde debe luchar contra los Desterrados, una facción mercenaria, y descubrir el destino de Cortana, todo mientras colabora con una nueva IA y un piloto para sobrevivir y detener a los Desterrados de tomar el control del anillo, que ha sido dañado y es inestable. La historia se centra en la lucha épica del Jefe Maestro para restaurar la esperanza, enfrentándose a un enemigo implacable y explorando la vasta escala del anillo, marcando un regreso a las raíces de la franquicia. ",
+    "carouselImages": [
+      "/imgcards/Halo infinite Slide 4.jpg",
+      "/imgcards/Halo infinite Slide 5.jpg",
+      "/imgcards/Halo infinite Slide 1.jpg",
+      "/imgcards/Halo infinite Slide 2.jpeg",
+      "/imgcards/Halo infinite Slide 3.jpg"
+      
+    ],
+    "tags": [
+      "Anime",
+      "Lucha",
+      "RPG"
+    ],
+    "trailerUrl": "https://youtu.be/PyMlV5_HRWk?si=TG1t2Zcf3raRJSJ9"
+  },
+
+  {
+    "id": 45,
+    "title": "Gears of War: E-Day",
+    "price": "Noviembre 2026",
+    "rating": "4.8",
+    "pillDescription": "Disparos/Lucha",
+    "img": "/imgcards/Gears of war Day E Slide 5.jpg",
+    "synopsis": "Gears of War: Día E (E-Day) es una precuela de la saga que explora el brutal Día de la Emergencia, cuando la Horda Locust emergió por primera vez de las profundidades de Sera para atacar a la humanidad, 14 años antes del primer juego. Los jugadores controlarán a un joven Marcus Fenix y Dom Santiago, reviviendo el terror inicial, la formación de su amistad y los orígenes de elementos icónicos como la Lancer, todo recreado en el motor Unreal Engine 5. ",
+    "carouselImages": [
+      "/imgcards/Gears of war Day E Slide 1.jpg",
+      "/imgcards/Gears of war Day E Slide 2.jpg",
+      "/imgcards/Gears of war Day E Slide 3.jpg",
+      "/imgcards/Gears of war Day E Slide 4.jpg" 
+    ],
+    "tags": [
+      "Anime",
+      "Lucha",
+      "RPG"
+    ],
+    "trailerUrl": "https://youtu.be/PyMlV5_HRWk?si=TG1t2Zcf3raRJSJ9"
+  },
+  {
+    "id": 46,
+    "title": "Halo Reach",
+    "price": "42.900.00",
+    "rating": "4.8",
+    "pillDescription": "Disparos/Lucha",
+    "img": "/imgcards/Halo Reach.avif",
+    "synopsis": "Halo: Reach narra la trágica historia del Equipo Noble, un escuadrón de élite Spartan III que defiende el planeta Reach, la última línea de defensa de la humanidad, durante la invasión del Covenant en el verano de 2552, mostrando el sacrificio de cada miembro para proteger información crucial que eventualmente llevará al Jefe Maestro a descubrir los Halo, culminando en la inevitable caída del planeta y el inicio de la guerra interestelar. ",
+    "carouselImages": [
+      "/imgcards/Halo Reach Slide 5.jpg",
+      "/imgcards/Halo Reach Slide 1.jpg",
+      "/imgcards/Halo Reach Slide 2.jpg",
+      "/imgcards/Halo Reach Slide 3.jpg",
+      "/imgcards/Halo Reach Slide 4.jpg"
+    
+    ],
+    "tags": [
+      "Anime",
+      "Lucha",
+      "RPG"
+    ],
+    "trailerUrl": "https://youtu.be/18-_9E0HNY4?si=DYz-wwzeuq1I7EIm"
+  },
+  {
+    "id": 47,
+    "title": "Marvel's Spider-Man 2",
+    "price": " 259.000",
+    "rating": "4.8",
+    "pillDescription": "Disparos/Lucha",
+    "img": "/imgcards/Spider-Man 2.jpg",
+    "synopsis": "Marvel's Spider-Man 2 sigue a Peter Parker y Miles Morales mientras se enfrentan a amenazas monumentales: el letal cazador Kraven el Cazador, que convierte Nueva York en una zona de caza para superpoderosos, y el siniestro simbionte Venom, que se une a Peter, corrompiéndolo y poniendo a prueba su amistad y su deber. Los jugadores alternan entre ambos héroes, usando sus habilidades únicas (las mejoras de simbionte de Peter y los poderes bioeléctricos de Miles) para explorar un mapa expandido que incluye Brooklyn y Queens, mientras equilibran sus vidas personales y la protección de la ciudad. ",
+    "carouselImages": [
+      "/imgcards/Spider Man Slide 1.jpg",
+      "/imgcards/Spider Man Slide 2.avif",
+      "/imgcards/Spider Man Slide 3.jpg",
+      "/imgcards/Spider Man Slide 4.webp",
+      "/imgcards/Spider Man Slide 5.jpg"
+      
+    ],
+    "tags": [
+      "Anime",
+      "Lucha",
+      "RPG"
+    ],
+    "trailerUrl": "https://youtu.be/rCIV0y8jNy4?si=lv2SC-4iKoQbL_F6"
+  },
+  {
+    "id": 48,
+    "title": "Dark Souls III",
+    "price": "Noviembre 2026",
+    "rating": "4.8",
+    "pillDescription": "Disparos/Lucha",
+    "img": "/imgcards/Dark Souls.jpg",
+    "synopsis": "Dark Souls 3 se sitúa en el Reino de Lothric, un mundo al borde del apocalipsis por el fin de la Era del Fuego, donde la Primera Llama se extingue, trayendo la Maldición de los No Muertos y la aparición de los <<< Marcados. El jugador asume el rol de un Latente, un no-muerto resucitado, para cazar a los Señores de la Ceniza que se niegan a cumplir su deber de enlazar la llama y prolongar la era, enfrentándose a un mundo en decadencia para decidir el destino de la luz y la oscuridad.  ",
+    "carouselImages": [
+      "/imgcards/Dark Souls Slide 1.jpg",
+      "/imgcards/Dark Souls Slide 2.jpg",
+      "/imgcards/Dark Souls Slide 3.webp",
+      "/imgcards/Dark Souls Slide 4.avif",
+      "/imgcards/Dark Souls Slide 5.jpg"
+      
+    ],
+    "tags": [
+      "Anime",
+      "Lucha",
+      "RPG"
+    ],
+    "trailerUrl": "https://youtu.be/_zDZYrIUgKE?si=m4pIK2a01ZdTohKs"
+  },
+  {
+    "id": 49,
+    "title": "METAL GEAR SOLID Δ: SNAKE EATER",
+    "price": "219.900",
+    "rating": "4.8",
+    "pillDescription": "Disparos/Lucha",
+    "img": "/imgcards/Metal Gear Solid.jpeg",
+    "synopsis": "Metal Gear Solid Δ: Snake Eater es un remake fiel del clásico Metal Gear Solid 3: Snake Eater, ambientado en la Guerra Fría de 1964, donde encarnas a Naked Snake (futuro Big Boss), infiltrándote en la jungla soviética para rescatar a un científico, solo para descubrir una traición de su mentora, The Boss, y enfrentarte a la legendaria Unidad Cobra en una misión que define su leyenda y el futuro de la guerra nuclear, con un enfoque en el sigilo, supervivencia y combate cuerpo a cuerpo (CQC), ahora modernizado con gráficos Unreal Engine 5 y opciones de control. ",
+    "carouselImages": [
+      "/imgcards/Metal Gear Solid Slide 1.jpg",
+      "/imgcards/Metal Gear Solid Slide 2.jpg",
+      "/imgcards/Metal Gear Solid Slide 3.jpg",
+      "/imgcards/Metal Gear Solid Slide 4.jpg",
+      "/imgcards/Metal Gear Solid Slide 5.webp"
+       
+    ],
+    "tags": [
+      "Anime",
+      "Lucha",
+      "RPG"
+    ],
+    "trailerUrl": "https://youtu.be/ajh3YHJ6baI?si=xPjXBz7tc86PgQ_V"
   }
+ 
 ]

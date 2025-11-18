@@ -1,14 +1,19 @@
 import { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "./GameCard.css";
 
 const GameCard = ({ item, favoritesIds, setFavoritesIds }) => {
   const [isFavorite, setIsFavorite] = useState(false);
+  const navigate = useNavigate();
 
   useEffect(() => {
     setIsFavorite(favoritesIds.includes(item.id));
   }, [favoritesIds]);
 
-  const toggleFavorite = () => {
+  const toggleFavorite = (e) => {
+
+    e.stopPropagation();
+
     const favoritesIds = localStorage.favoritesIds
       ? JSON.parse(localStorage.favoritesIds)
       : [];
@@ -25,8 +30,12 @@ const GameCard = ({ item, favoritesIds, setFavoritesIds }) => {
     setFavoritesIds(newData);
   };
 
+  const handleCardClick = () => {
+    navigate(`/detail/${item.id}`);
+  };
+
   return (
-    <article className="game-card" id={item.id}>
+    <article className="game-card" id={item.id} onClick={handleCardClick}>
       <div className="card-media">
         <img src={item.img} alt={item.title} />
       </div>
