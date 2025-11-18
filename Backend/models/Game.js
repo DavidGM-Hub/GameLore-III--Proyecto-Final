@@ -1,18 +1,10 @@
-/**  (modelo de juego con Mongoose)*/
+// Backend/routes/games.js
+const express = require('express');
+const router = express.Router();
 
-// backend/models/Game.js
-const mongoose = require('mongoose');
-
-const commentSchema = new mongoose.Schema({
-  text: String,
-  date: { type: Date, default: Date.now }
+// Rutas básicas para games (puedes expandirlas después)
+router.get('/', (req, res) => {
+    res.json({ message: 'Games endpoint' });
 });
 
-const gameSchema = new mongoose.Schema({
-  title: String,
-  image: String,
-  rating: { type: Number, default: 0 },
-  comments: [commentSchema]
-});
-
-module.exports = mongoose.model('Game', gameSchema);
+module.exports = router;

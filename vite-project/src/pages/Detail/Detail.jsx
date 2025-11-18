@@ -2,43 +2,111 @@ import React, { useState, useEffect } from "react";
 import "./Detail.css";
 import { useParams } from "react-router-dom";
 import gamesData from "../../jsons/games.json";
+// 🆕 IMPORTAR COMPONENTES
+import Navbar from "../../components/Navbar/Navbar";
+import Sidebar from "../../components/Sidebar/Sidebar";
+import Footer from "../../components/Footer/Footer";
+import { useLocalStorage } from "../../hooks/useLocalStorage";
 
 const Detail = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [rating, setRating] = useState(0);
   const [hoverRating, setHoverRating] = useState(0);
   const [game, setGame] = useState(null);
+  const [reviews, setReviews] = useState([]);
+  const [comment, setComment] = useState("");
+  // 🆕 ESTADOS PARA NAVBAR Y SIDEBAR
+  const [isOpenSidebar, setIsOpenSidebar] = useState(false);
+  const [favoritesIds, setFavoritesIds] = useLocalStorage("favoritesIds", []);
 
   const { id } = useParams();
 
   useEffect(() => {
     const foundGame = gamesData.find(game => game.id === parseInt(id));
     setGame(foundGame);
+    fetchReviews();
   }, [id]);
 
-  const reviews = [
-    {
-      user: "Jugador Épico 01",
-      stars: 4,
-      text: '"El mejor MMORPG que he jugado en años. El sistema de combate es fluido y la historia te atrapa desde el inicio. ¡Recomendado!"',
-    },
-    {
-      user: "Anónimo_Gamer",
-      stars: 5,
-      text: '"Gráficos hermosos y una personalización increíble. Es free-to-play, pero la calidad es de un juego AAA. Un 10/10."',
-    },
-    {
-      user: "LoreMaster",
-      stars: 3,
-      text: '"Buen juego, pero necesita optimización en zonas de mucha gente. Aun así, un sólido RPG para pasar el rato."',
-    },
-  ];
+  // 🆕 FUNCIÓN PARA EL SIDEBAR
+  const toggleSidebar = () => {
+    setIsOpenSidebar(!isOpenSidebar);
+  };
 
-  
+  // 🆕 FUNCIÓN PARA AÑADIR/QUITAR FAVORITOS
+  const handleAddToFavorites = () => {
+    if (!game) return;
+
+    const isAlreadyFavorite = favoritesIds.some(favId => favId === game.id);
+
+    if (!isAlreadyFavorite) {
+      const updatedFavorites = [...favoritesIds, game.id];
+      setFavoritesIds(updatedFavorites);
+      alert(`¡${game.title} añadido a favoritos!`);
+    } else {
+      const updatedFavorites = favoritesIds.filter(favId => favId !== game.id);
+      setFavoritesIds(updatedFavorites);
+      alert(`¡${game.title} quitado de favoritos!`);
+    }
+  };
+
+  // FUNCIÓN PARA OBTENER RESEÑAS DEL BACKEND
+  const fetchReviews = async () => {
+    try {
+      const response = await fetch(`http://localhost:3000/api/reviews/game/${id}`);
+      if (response.ok) {
+        const data = await response.json();
+        setReviews(data);
+      }
+    } catch (error) {
+      console.error("Error cargando reseñas:", error);
+    }
+  };
+
+  // FUNCIÓN PARA ENVIAR RESEÑAS AL BACKEND
+  const handleSubmitReview = async (e) => {
+    e.preventDefault();
+
+    if (rating === 0 || !comment.trim()) {
+      alert("Por favor, selecciona una calificación y escribe un comentario");
+      return;
+    }
+
+    try {
+      const response = await fetch("http://localhost:3000/api/reviews", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          gameId: parseInt(id),
+          userName: "Usuario",
+          rating: rating,
+          comment: comment,
+        }),
+      });
+
+      if (response.ok) {
+        const newReview = await response.json();
+        console.log("✅ Reseña enviada:", newReview);
+
+        setRating(0);
+        setComment("");
+        setHoverRating(0);
+        fetchReviews();
+
+        alert("¡Reseña enviada correctamente!");
+      } else {
+        alert("Error al enviar la reseña");
+      }
+    } catch (error) {
+      console.error("Error enviando reseña:", error);
+      alert("Error de conexión");
+    }
+  };
 
   const renderDots = () => {
     if (!game) return null;
-    
+
     return (
       <div className="carousel-dots">
         {game.carouselImages.map((_, index) => (
@@ -63,7 +131,7 @@ const Detail = () => {
 
   useEffect(() => {
     if (!game) return;
-    
+
     const interval = setInterval(nextSlide, 4500);
     return () => clearInterval(interval);
   }, [game]);
@@ -73,12 +141,6 @@ const Detail = () => {
     setHoverRating(0);
   };
 
-  const handleSubmitReview = (e) => {
-    e.preventDefault();
-    console.log("Reseña enviada con calificación:", rating);
-  };
-
-  // Si no se encuentra el juego, mostrar mensaje
   if (!game) {
     return (
       <div className="game-not-found">
@@ -90,54 +152,13 @@ const Detail = () => {
 
   return (
     <>
-      {/* 🧭 Navbar */}
-      <header className="navbar">
-        <button className="menu-toggle" id="menu-toggle-btn">
-          <i className="fas fa-bars"></i>
-        </button>
-        <div className="logo">
-          <a href="#">
-            <span>Game</span>
-            <span className="orange">Lore</span>
-          </a>
-        </div>
-        <nav className="nav-links">
-          <a href="#">Inicio</a>
-          <a href="#">Catálogo</a>
-          <a href="#" id="favoritos-btn">
-            <i className="fas fa-heart"></i> Favoritos
-            <span id="fav-count" className="fav-count">
-              0
-            </span>
-          </a>
-          <a href="#">Soporte</a>
-        </nav>
-      </header>
+      {/* 🧭 NAVBAR FUNCIONAL */}
+      <Navbar onClickMenu={toggleSidebar} favoritesIds={favoritesIds} />
 
-      {/* 📂 Sidebar */}
-      <aside className="sidebar" id="sidebar">
-        <h2>Menu</h2>
-        <a href="#">
-          <i className="fas fa-meteor"></i> Acción
-        </a>
-        <a href="#" className="active">
-          <i className="fas fa-scroll"></i> RPG
-        </a>
-        <a href="#">
-          <i className="fas fa-chess-knight"></i> Estrategia
-        </a>
-        <a href="#">
-          <i className="fas fa-ghost"></i> Terror
-        </a>
-        <a href="#">
-          <i className="fas fa-futbol"></i> Deportes
-        </a>
-        <a href="#">
-          <i className="fas fa-globe"></i> MMO
-        </a>
-      </aside>
+      {/* 📂 SIDEBAR FUNCIONAL */}
+      <Sidebar isOpen={isOpenSidebar} />
 
-      {/*  Contenido principal */}
+      {/* CONTENIDO PRINCIPAL */}
       <main className="game-page-container">
         {/* Encabezado del juego */}
         <section className="game-header">
@@ -148,9 +169,8 @@ const Detail = () => {
                 {game.carouselImages.map((slide, index) => (
                   <div
                     key={index}
-                    className={`carousel-item ${
-                      index === currentSlide ? "active" : ""
-                    }`}
+                    className={`carousel-item ${index === currentSlide ? "active" : ""
+                      }`}
                   >
                     <img src={slide} alt={`${game.title} Slide ${index + 1}`} />
                     <div className="carousel-caption">
@@ -177,8 +197,9 @@ const Detail = () => {
                 <button className="btn-primary">
                   <i className="fas fa-download"></i> Descargar Ahora
                 </button>
-                <button className="btn-secondary">
-                  <i className="fas fa-heart"></i> Añadir a Favoritos
+                <button className="btn-secondary" onClick={handleAddToFavorites}>
+                  <i className="fas fa-heart"></i>
+                  {favoritesIds.includes(game.id) ? " Quitar de Favoritos" : " Añadir a Favoritos"}
                 </button>
                 <a
                   href={game.trailerUrl}
@@ -209,14 +230,13 @@ const Detail = () => {
                 const ratingValue = parseFloat(game.rating);
                 const isFilled = i < Math.floor(ratingValue);
                 const isHalf = i === Math.floor(ratingValue) && ratingValue % 1 >= 0.5;
-                
+
                 return (
                   <i
                     key={i}
-                    className={`${
-                      isHalf ? "fas fa-star-half-alt" : 
+                    className={`${isHalf ? "fas fa-star-half-alt" :
                       isFilled ? "fas fa-star" : "far fa-star"
-                    } filled`}
+                      } filled`}
                   ></i>
                 );
               })}
@@ -239,9 +259,8 @@ const Detail = () => {
                   return (
                     <i
                       key={value}
-                      className={`${isFilled ? "fas" : "far"} fa-star ${
-                        isFilled ? "filled" : ""
-                      }`}
+                      className={`${isFilled ? "fas" : "far"} fa-star ${isFilled ? "filled" : ""
+                        }`}
                       onClick={() => handleStarClick(value)}
                       onMouseEnter={() => setHoverRating(value)}
                       onMouseLeave={() => setHoverRating(0)}
@@ -253,6 +272,8 @@ const Detail = () => {
               <textarea
                 placeholder={`¿Qué te pareció ${game.title}? Sé detallado (máx. 500 caracteres)...`}
                 maxLength="500"
+                value={comment}
+                onChange={(e) => setComment(e.target.value)}
               ></textarea>
               <button type="submit" className="btn-primary">
                 Enviar Reseña
@@ -268,28 +289,38 @@ const Detail = () => {
                 paddingBottom: "40px",
               }}
             >
-              Reseñas Destacadas de la Comunidad
+              Reseñas de la Comunidad ({reviews.length})
             </h3>
 
             <div className="reviews-list">
-              {reviews.map((review, index) => (
-                <article key={index} className="review-card">
-                  <div className="review-header">
-                    <span className="user-name">{review.user}</span>
-                    <div className="review-stars">
-                      {[...Array(5)].map((_, i) => (
-                        <i
-                          key={i}
-                          className={`fas fa-star ${
-                            i < review.stars ? "filled" : ""
-                          }`}
-                        ></i>
-                      ))}
+              {reviews.length > 0 ? (
+                reviews.map((review) => (
+                  <article key={review._id} className="review-card">
+                    <div className="review-header">
+                      <span className="user-name">{review.userName}</span>
+                      <div className="review-stars">
+                        {[...Array(5)].map((_, i) => (
+                          <i
+                            key={i}
+                            className={`fas fa-star ${i < review.rating ? "filled" : ""
+                              }`}
+                          ></i>
+                        ))}
+                      </div>
                     </div>
-                  </div>
-                  <p className="review-text">{review.text}</p>
-                </article>
-              ))}
+                    <p className="review-text">{review.comment}</p>
+                    <small className="review-date">
+                      {new Date(review.createdAt).toLocaleDateString('es-ES', {
+                        year: 'numeric',
+                        month: 'long',
+                        day: 'numeric'
+                      })}
+                    </small>
+                  </article>
+                ))
+              ) : (
+                <p>No hay reseñas aún. ¡Sé el primero en comentar!</p>
+              )}
             </div>
           </div>
         </section>
@@ -308,7 +339,7 @@ const Detail = () => {
               <div className="req-item-list">
                 <div className="req-item">
                   <i className="fas fa-desktop"></i>
-                  <strong>OS:</strong> Windows 10 64-bit
+                  <strong>OS:</strong> Windows 10 64-bit /
                 </div>
                 <div className="req-item">
                   <i className="fas fa-microchip"></i>
@@ -344,7 +375,7 @@ const Detail = () => {
               <div className="req-item-list">
                 <div className="req-item">
                   <i className="fas fa-desktop"></i>
-                  <strong>OS:</strong> Windows 10 64-bit (última actualización)
+                  <strong>OS:</strong> Windows 10 64-bit / Windows 11
                 </div>
                 <div className="req-item">
                   <i className="fas fa-microchip"></i>
@@ -382,43 +413,8 @@ const Detail = () => {
         </section>
       </main>
 
-      {/* ⚓ Footer */}
-      <footer className="footer">
-        <div className="footer-content">
-          <div className="footer-section about">
-            <h2>
-              Game<span className="orange">Lore</span>
-            </h2>
-            <p>
-              Tu portal de información y reseñas de videojuegos. Jugando en
-              serio desde 2023.
-            </p>
-          </div>
-
-          <div className="footer-section links">
-            <h3>Enlaces Rápidos</h3>
-            <a href="#">Sobre Nosotros</a>
-            <a href="#">Términos de Servicio</a>
-            <a href="#">Política de Privacidad</a>
-          </div>
-
-          <div className="footer-section social">
-            <h3>Síguenos</h3>
-            <a href="#" target="_blank" rel="noopener noreferrer">
-              <i className="fab fa-facebook-f"></i>
-            </a>
-            <a href="#" target="_blank" rel="noopener noreferrer">
-              <i className="fab fa-twitter"></i>
-            </a>
-            <a href="#" target="_blank" rel="noopener noreferrer">
-              <i className="fab fa-instagram"></i>
-            </a>
-          </div>
-        </div>
-        <div className="footer-bottom">
-          &copy; 2025 GameLore | Todos los derechos reservados.
-        </div>
-      </footer>
+      {/* ⚓ FOOTER */}
+      <Footer />
     </>
   );
 };

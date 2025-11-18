@@ -23,11 +23,20 @@ const Home = () => {
       <Navbar onClickMenu={toggleSidebar} favoritesIds={favoritesIds} />
       <Sidebar isOpen={isOpenSidebar} />
       <Banner />
+      <section id="inicio-section">
       <Carousel />
-      <Content favoritesIds={favoritesIds} setFavoritesIds={setFavoritesIds} />
-      <Favorites favoritesIds={favoritesIds} setFavoritesIds={setFavoritesIds} />
+      </section>
+      <section id="catalog-section">
+        <Content favoritesIds={favoritesIds} setFavoritesIds={setFavoritesIds} />
+      </section>
+
+      <section id="favorites-section">
+        <Favorites favoritesIds={favoritesIds} setFavoritesIds={setFavoritesIds} />
+      </section>
       <Generos />
+      <section id="Support-section">
       <Footer />
+      </section>
     </>
   );
 };
